@@ -84,6 +84,17 @@ The original 25 red-car views helped fit the geometry. The median silhouette int
 
 On the second car, the [silver profile check](examples/srt8/rays.json) gives **97.21%** for the filled exterior silhouette. The lower edge in the sill region is short by about 5.3 pixels on average. The [depth study](docs/validation/README.md) compares estimates from three networks with ray depth from the model. Reflections in glass and clear plastic still need manual review.
 
+<details>
+<summary><strong>Compare the door in a photo depth map and the exported model</strong></summary>
+
+![The silver car after depth registration, the traced GLB and a vertical section across the right front door](docs/images/profile-depth.png)
+
+Follow the white line down the door. Over the same range of heights the registered estimate turns inward **19.1 mm**, while rays through the model give **53.4 mm**. The camera samples a slightly different section from the fixed cut above and includes the side molding. The two cars also differ, so a physical measurement would be needed to check either result.
+
+[Repeat the Apple Depth Pro study](https://github.com/JuanQuenga/autometrology/blob/main/docs/depth.md) · [Download both curves](examples/srt8/depth-section.csv) · [See the full statistics](examples/srt8/depth-stats.json)
+
+</details>
+
 [All nine rounds and marked critiques](compare/scores.md) · [Validation reports](docs/validation/README.md) · [Mesh audit](docs/validation/mesh.json)
 
 ## Rebuild or continue

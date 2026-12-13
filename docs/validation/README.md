@@ -28,6 +28,18 @@ Each value is the median across the 25 per-image medians for `all`. Signed bias 
 
 The silver car did not supply the 2010 body shape. It did supply its own camera observations, so this is a test on a different vehicle with fitted cameras. The [exercise](../../examples/srt8/README.md) explains the held-out marks and the poor lamp close-up. Its regional edge statistic samples predicted boundaries against the hand trace. It differs from the bidirectional distance used on the original walkaround. Do not combine the two reports.
 
+### One door in two depth maps
+
+![Registered single-photo depth compared with the public mesh and a vertical section at pixel column 823](../images/profile-depth.png)
+
+We used [Apple Depth Pro](https://huggingface.co/apple/DepthPro-hf) on the silver profile and registered the field to 22 controls. Of the 350,842 valid interior pixels, half differ from the mesh by at most **38.1 mm** and 90% by at most **97.5 mm**. Orange marks a surface estimated farther from the camera than the ray hit. Turquoise marks a closer one.
+
+Follow column 823 between heights of 662 and 270 mm. The registered estimate turns in by 19.1 mm and the GLB by 53.4 mm. The image column crosses the side molding and a small range of X positions. That is why it samples a different section from the fixed 50.82 mm return above. Both curves depend on the camera fit, and the two cars differ.
+
+[Repeat the measurement](https://github.com/JuanQuenga/autometrology/blob/main/docs/depth.md) · [Compare 210 sample pairs](../../examples/srt8/depth-section.csv) · [Statistics](../../examples/srt8/depth-stats.json)
+
+Photo by [OWS Photography](../../CREDITS.md#silver-srt8-photographs), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), resized, masked and processed into a depth estimate. Model and diagram by Juan Quenga under the same license.
+
 ## File checks
 
 * [Khronos glTF validation](gltf.json) reported zero errors, warnings, information messages and hints on the release GLB.
