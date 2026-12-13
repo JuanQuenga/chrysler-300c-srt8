@@ -16,7 +16,8 @@
 | [GLB model](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/SRT8.glb) · 116 MiB | Import the 802 named meshes and PBR materials. The file uses meters with Y up. |
 | [Blender scene](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C-SRT8.blend) · 113 MiB | Edit the geometry and shaders. Five cameras contain rectified reference photos for viewport comparison. The studio lighting is packed. |
 | [SolidCraft assembly](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C-SRT8.sc) · 80 MiB | Inspect the 794 mesh bodies and four native slotted brake rings. The separate [ring sketches, STEP and GLB](atelier/real/cad) are in the checkout. |
-| [All release files and checksums](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/tag/v0.1.0) | Check a download or grab the offline photo comparison. |
+| [Photo comparison](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Comparisons.html) · 5 MiB | Open the five matched cameras side by side, change the opacity or drag a divider over the car. |
+| [All release files and checksums](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/tag/v0.1.0) | Check downloads against the supplied SHA-256 hashes. |
 
 The viewer is self-contained. It works without a server. The car has **5,140,136 triangles** and **3,116,630 vertices**. A desktop with hardware acceleration makes it easier to inspect the fine details.
 

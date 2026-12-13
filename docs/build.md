@@ -51,6 +51,17 @@ Use a recent Node.js with npm. The viewer bundles Three.js, the GLB, shadows and
 
 ![Headlight, grille, front fender and corner in the standalone viewer](images/viewer-v9.jpg)
 
+## Rebuild the offline photo gallery
+
+The five licensed photographs and the matching full-frame renders ship in the checkout. This step needs only Pillow and the Python standard library. The template contains no external scripts. After installing the Node dependencies above, you can run the interaction checks with Chromium.
+
+```sh
+python studio/compare.py
+node studio/test-comparison.mjs
+```
+
+Open `Comparisons.html` from disk. Use the thumbnail strip or the left and right arrows to step through the cameras. The overlay and draggable wipe both start at 50 percent.
+
 ## Blender and the silver comparison
 
 Install the optional engine in the geometry environment. The `bpy` wheel is platform-specific. These commands were tested with 4.5.3 on CPython 3.11.

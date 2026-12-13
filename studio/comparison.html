@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>300C SRT8 · Camera study</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #0d1012;
+        --sub: #aab5ba;
+        --teal: #70e8d4;
+        --stroke: #2b3033;
+        --mix: 50%;
+        --alpha: 0.5;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--ink);
+        color: #f7f6f2;
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(1800px, 96vw);
+        margin: 0 auto;
+        padding: clamp(15px, 2.9vh, 44px) 0 24px;
+      }
+      header,
+      nav,
+      .tools,
+      .group,
+      footer,
+      .caption,
+      .meter,
+      .control {
+        display: flex;
+        align-items: center;
+      }
+      header,
+      nav,
+      .caption,
+      footer {
+        justify-content: space-between;
+        gap: 16px;
+      }
+      header {
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--stroke);
+      }
+      h1 {
+        font-size: clamp(25px, 2.4vw, 41px);
+        font-weight: 510;
+        letter-spacing: -0.05em;
+        margin: 3px 0 0;
+      }
+      .meta,
+      .counter,
+      .key,
+      output {
+        font:
+          600 12px/1.3 ui-monospace,
+          monospace;
+        letter-spacing: 0.09em;
+        color: var(--teal);
+      }
+      p {
+        margin: 0;
+      }
+      header p {
+        color: var(--sub);
+        max-width: 54ch;
+        text-align: right;
+        font-size: 14px;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+        cursor: pointer;
+      }
+      button,
+      select {
+        padding: 9px 14px;
+        border: 1px solid var(--stroke);
+        background: #171b1d;
+        border-radius: 7px;
+        color: #edf1ef;
+        font-weight: 500;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--teal);
+      }
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible {
+        outline: 3px solid var(--teal);
+        outline-offset: 3px;
+      }
+      nav {
+        padding: 16px 0;
+        flex-wrap: wrap;
+      }
+      .group {
+        gap: 6px;
+      }
+      .tools {
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .control {
+        border: 1px solid var(--stroke);
+        padding: 3px;
+        background: #15191b;
+        border-radius: 8px;
+      }
+      .control button {
+        padding: 7px 13px;
+        border: 0;
+        background: none;
+        border-radius: 5px;
+        color: var(--sub);
+        font-size: 14px;
+      }
+      .control button[aria-pressed='true'] {
+        color: #101818;
+        background: var(--teal);
+      }
+      select {
+        max-width: min(300px, 57vw);
+        padding-right: 26px;
+        font-size: 14px;
+      }
+      .group button {
+        width: 42px;
+        font-size: 19px;
+        line-height: 21px;
+        padding: 10px;
+      }
+      .counter {
+        margin-left: 8px;
+        letter-spacing: 0.05em;
+        color: var(--sub);
+      }
+      .meter {
+        gap: 8px;
+        font-size: 13px;
+        color: var(--sub);
+      }
+      .meter[hidden] {
+        display: none;
+      }
+      output {
+        min-width: 4ch;
+        color: white;
+      }
+      input[type='range'] {
+        accent-color: var(--teal);
+        width: clamp(86px, 10vw, 160px);
+        height: 22px;
+        margin: 0;
+      }
+      #stage {
+        position: relative;
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        justify-content: center;
+      }
+      figure {
+        position: relative;
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        margin: 0;
+        background: #161b1f;
+      }
+      figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        user-select: none;
+        pointer-events: none;
+      }
+      figcaption {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        padding: 6px 9px;
+        border-radius: 4px;
+        background: #090e12dc;
+        color: white;
+        font:
+          600 12px ui-monospace,
+          monospace;
+        letter-spacing: 0.06em;
+      }
+      #stage:not([data-mode='pair']) {
+        width: min(100%, 93vh);
+        margin: auto;
+        display: block;
+      }
+      #stage:not([data-mode='pair']) .render {
+        position: absolute;
+        inset: 0;
+      }
+      #stage[data-mode='mix'] .render {
+        opacity: var(--alpha);
+      }
+      #stage[data-mode='mix'] figcaption {
+        display: none;
+      }
+      #stage[data-mode='wipe'] .render {
+        clip-path: inset(0 0 0 var(--mix));
+      }
+      #stage[data-mode='wipe'] .render figcaption {
+        left: auto;
+        right: 12px;
+      }
+      #stage[data-mode='wipe'] {
+        cursor: ew-resize;
+        touch-action: pan-y;
+      }
+      #stage[data-mode='wipe']:after {
+        content: '';
+        position: absolute;
+        left: var(--mix);
+        top: 0;
+        height: 100%;
+        border-left: 2px solid var(--teal);
+        pointer-events: none;
+      }
+      .caption {
+        padding: 16px 0;
+      }
+      .caption p {
+        font-size: 15px;
+      }
+      .key {
+        white-space: nowrap;
+        color: var(--sub);
+        letter-spacing: 0;
+      }
+      #views {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: thin;
+        padding: 4px 2px 14px;
+      }
+      #views button {
+        min-width: 100px;
+        flex: 1;
+        padding: 2px;
+        overflow: hidden;
+        position: relative;
+        background: none;
+        border: 2px solid transparent;
+        border-radius: 6px;
+        opacity: 0.64;
+      }
+      #views img {
+        display: block;
+        width: 100%;
+        height: clamp(60px, 8.5vw, 126px);
+        object-fit: cover;
+        object-position: 50% 61%;
+        border-radius: 2px;
+      }
+      #views button[aria-current='true'],
+      #views button:hover {
+        border-color: var(--teal);
+        opacity: 1;
+      }
+      #views span {
+        position: absolute;
+        left: 7px;
+        bottom: 6px;
+        padding: 2px 5px;
+        background: #0d1012cb;
+        border-radius: 3px;
+        font:
+          11px ui-monospace,
+          monospace;
+      }
+      footer {
+        font-size: 12px;
+        flex-wrap: wrap;
+        padding-top: 14px;
+        border-top: 1px solid var(--stroke);
+        color: var(--sub);
+      }
+      footer a,
+      summary {
+        color: var(--sub);
+        text-underline-offset: 3px;
+        cursor: pointer;
+      }
+      pre {
+        max-width: 90vw;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        font:
+          13px/1.7 ui-monospace,
+          monospace;
+      }
+      details {
+        font-size: 12px;
+        color: var(--sub);
+        margin-top: 14px;
+      }
+      @media (max-width: 770px) {
+        header,
+        .caption {
+          display: block;
+        }
+        header p {
+          text-align: left;
+          margin-top: 7px;
+        }
+        .tools {
+          width: 100%;
+          gap: 10px;
+        }
+        .control button {
+          padding: 8px 12px;
+        }
+        main {
+          width: 94vw;
+        }
+        #stage[data-mode='pair'] {
+          display: block;
+        }
+        .render {
+          margin-top: 4px;
+        }
+        #stage:not([data-mode='pair']) .render {
+          margin-top: 0;
+        }
+        .caption p {
+          margin-bottom: 4px;
+        }
+        .counter {
+          margin-left: 3px;
+          font-size: 11px;
+        }
+        .key {
+          font-size: 11px;
+        }
+        #views button {
+          min-width: 95px;
+        }
+        nav {
+          gap: 9px;
+          padding: 12px 0;
+        }
+        footer {
+          gap: 6px;
+        }
+        .group {
+          gap: 4px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <div class="meta">CHRYSLER &nbsp; / &nbsp; 2010 &nbsp; / &nbsp; R09</div>
+          <h1>300C SRT8 · Camera study</h1>
+        </div>
+        <p>{{intro}}</p>
+      </header>
+      <nav aria-label="Comparison">
+        <div class="group">
+          <button id="prev" aria-label="Previous camera">←</button
+          ><select id="camera" aria-label="Camera"></select
+          ><button id="next" aria-label="Next camera">→</button
+          ><span class="counter" id="number"></span>
+        </div>
+        <div class="tools">
+          <div class="control" aria-label="Mode" role="group">
+            <button data-layout="pair" aria-pressed="true">Side by side</button
+            ><button data-layout="mix" aria-pressed="false">Overlay</button
+            ><button data-layout="wipe" aria-pressed="false">Wipe</button>
+          </div>
+          <label class="meter" hidden
+            ><span id="adjust">Opacity</span
+            ><input id="slider" type="range" min="0" max="100" value="50" /><output id="value"
+              >50%</output
+            ></label
+          >
+        </div>
+      </nav>
+      <div id="stage" data-mode="pair">
+        <figure>
+          <img id="photo" alt="Reference photograph" draggable="false" />
+          <figcaption>PHOTO</figcaption>
+        </figure>
+        <figure class="render">
+          <img id="model" alt="Matched render" draggable="false" />
+          <figcaption>RENDER</figcaption>
+        </figure>
+      </div>
+      <div class="caption" aria-live="polite">
+        <p id="note"></p>
+        <span class="key" id="metric"></span>
+      </div>
+      <div id="views" aria-label="View thumbnails"></div>
+      <footer>
+        <div>{{credit}}</div>
+        <div>
+          Render © Juan Quenga &nbsp; · &nbsp;
+          <a href="https://github.com/JuanQuenga/chrysler-300c-srt8">Project files</a>
+        </div>
+      </footer>
+      <details>
+        <summary>Sources, changes and licenses</summary>
+        <pre>{{authors}}</pre>
+        <pre>{{license}}</pre>
+      </details>
+    </main>
+    <script>
+      const frames=/*DATA*/;
+      const by=id=>document.getElementById(id);
+      let current=0;
+      const stage=by('stage'),buttons=[...document.querySelectorAll('[data-layout]')],strip=by('views'),camera=by("camera"),slider=by('slider');
+      const num=i=>String(i+1).padStart(2,'0');
+      frames.forEach(({title,thumb},i)=>{
+       camera.add(new Option(title,i));
+       const b=document.createElement('button');
+       b.setAttribute('aria-label',title);b.title=title;
+       const image=new Image();image.src=thumb;image.alt='';
+       const tag=document.createElement('span');tag.textContent=num(i);
+       b.append(image,tag);b.onclick=()=>show(i);strip.append(b);
+      });
+      function show(i){
+       current=(i+frames.length)%frames.length;
+       const row=frames[current];
+       by('photo').src=row.a;by('model').src=row.b;by('note').textContent=row.caption;by('metric').textContent=row.metric;by('number').textContent=num(current)+' / '+frames.length;camera.value=current;
+       [...strip.children].forEach((b,i)=>b.setAttribute('aria-current',String(current===i)));
+       const sel=strip.children[current];
+       if(sel.offsetLeft-strip.offsetLeft<strip.scrollLeft||sel.offsetLeft-strip.offsetLeft+sel.offsetWidth>strip.scrollLeft+strip.clientWidth)strip.scrollLeft=sel.offsetLeft-strip.offsetLeft-strip.clientWidth/2+sel.offsetWidth/2;
+      }
+      function update(value){
+       slider.value=Math.max(0,Math.min(100,Math.round(value)));
+       stage.style.setProperty('--mix',slider.value+'%');stage.style.setProperty('--alpha',slider.value/100);by('value').textContent=slider.value+'%';
+      }
+      function layout(mode){
+       stage.dataset.mode=mode;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.layout===mode)));
+       document.querySelector('.meter').hidden=mode==='pair';by('adjust').textContent=mode==='mix'?'Opacity':'Split';update(50);
+      }
+      buttons.forEach(b=>b.onclick=()=>layout(b.dataset.layout));
+      by('next').onclick=()=>show(current+1);by('prev').onclick=()=>show(current-1);
+      camera.onchange=()=>show(Number(camera.value));slider.oninput=()=>update(slider.value);
+      function move(e){const box=stage.getBoundingClientRect();update(100*(e.clientX-box.left)/box.width)}
+      stage.onpointerdown=e=>{if(stage.dataset.mode==='wipe'){stage.setPointerCapture(e.pointerId);move(e)}};
+      stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))move(e)};
+      document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+      show(0);
+    </script>
+  </body>
+</html>
