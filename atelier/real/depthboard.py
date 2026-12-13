@@ -89,7 +89,7 @@ def view(i, dest, lim=680, choose=preds):
         if k != "mesh":
             residual = np.where(ok, g - mesh, np.nan)
             d["maps"][k] += [
-                cv(rgb(0.5 - residual / 300, difLUT)),
+                cv(rgb(0.5 + residual / 300, difLUT)),
                 round(float(np.nanmedian(abs(residual)))),
             ]
     return d

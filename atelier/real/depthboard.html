@@ -30,7 +30,7 @@ const [views,names]=__JSON__, $=n=>document.getElementById(n),keys=Object.keys(n
 views.forEach((t,i)=>$('views').add(new Option(String(t.i).padStart(2,'0')+(t.title?'   ·   '+t.title:''),i)))
 keys.slice(1).forEach(k=>$('method').add(new Option(names[k],k)))
 $('method').hidden=keys.length<=2
-const captions=['Near is light. Both estimates use the same camera range as the mesh. Photo outlines mask out the surroundings.','Each relief view uses the same grazing light on normals recovered from smoothed depth. Small creases can disappear in the photo estimates.','The bottom pair shows each estimate minus the mesh. Orange means the estimated surface is closer to the camera. Labels give the median absolute gap inside the common outline.']
+const captions=['Near is light. Both estimates use the same camera range as the mesh. Photo outlines mask out the surroundings.','Each relief view uses the same grazing light on normals recovered from smoothed depth. Small creases can disappear in the photo estimates.','The bottom pair shows each estimate minus the mesh. Orange means the estimate is farther from the camera. Turquoise means closer. Labels give the median absolute gap inside the common outline.']
 let mode=0
 function change(){
  const t=views[Number($('views').value)]
@@ -45,8 +45,8 @@ function change(){
  $('cm'+(j+1)).textContent=mode===2?t.maps[k][3]+' mm':''
  })
  ;[...$('mode').children].forEach((el,i)=>{el.className=i===mode?'active':'';el.setAttribute('aria-pressed',String(i===mode))})
- $('low').textContent=[t.near.toFixed(1)+' m','Grazing light','+150 mm'][mode]
- $('high').textContent=[t.far.toFixed(1)+' m','Face light','−150 mm'][mode]
+ $('low').textContent=[t.near.toFixed(1)+' m','Grazing light','−150 mm'][mode]
+ $('high').textContent=[t.far.toFixed(1)+' m','Face light','+150 mm'][mode]
  $('ramp').style.background='linear-gradient(to right,'+['#fff5b7,#fdd581,#f69d53,#e66554,#b33965,#7a2a7f,#492470,#252355,#182344','#21262a,#d8e8f0','#00bfc8,#188b9f,#246072,#2b404d,#292c33,#523942,#855045,#cc6e44,#ffb858'][mode]+')'
  $('help').textContent=captions[mode]+' Photo depth is approximate. Reflective paint and clear glass can give misleading results.'
 }
