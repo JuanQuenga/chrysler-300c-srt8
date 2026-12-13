@@ -1,0 +1,52 @@
+[
+  [
+    8,
+    [
+      295,
+      475,
+      413,
+      654
+    ],
+    "Parked steering angle is missing at the front rim."
+  ],
+  [
+    20,
+    [
+      43,
+      683,
+      656,
+      899
+    ],
+    "The chin looks flat and the corner return too square."
+  ],
+  [
+    13,
+    [
+      1006,
+      563,
+      1303,
+      727
+    ],
+    "Fender crease softens too early above the headlight."
+  ],
+  [
+    19,
+    [
+      787,
+      518,
+      1135,
+      806
+    ],
+    "Headlamp optics and grille wire need sharper detail."
+  ],
+  [
+    7,
+    [
+      208,
+      361,
+      682,
+      766
+    ],
+    "Glare from the bright ground washes the doors pink."
+  ]
+]

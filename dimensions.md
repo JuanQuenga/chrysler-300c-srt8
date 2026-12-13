@@ -1,6 +1,6 @@
 # 2010 Chrysler 300C SRT8 · LX sedan
 
-The photo subject is the US-market Inferno Red car photographed by Diversion Motors in Wisconsin. The [listing photographs](https://classiccars.com/listings/view/1563154/2010-chrysler-300c-for-sale-in-manitowoc-wisconsin-54220) show a complete stationary walkaround. The [matching auction](https://carsandbids.com/auctions/rNky2eW4/2010-chrysler-300c-srt8) identifies the trim, interior, color and sunroof. See `refs/stock/sources.json` for image provenance.
+The photo subject is the US-market Inferno Red car photographed by Diversion Motors in Wisconsin. The [listing photographs](https://classiccars.com/listings/view/1563154/2010-chrysler-300c-for-sale-in-manitowoc-wisconsin-54220) show a complete stationary walkaround. The [matching auction](https://carsandbids.com/auctions/rNky2eW4/2010-chrysler-300c-srt8) identifies the trim, interior, color and sunroof. See [sources and usage terms](CREDITS.md) for photo provenance.
 
 ## Dimensional controls
 

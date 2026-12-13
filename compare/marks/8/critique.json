@@ -1,0 +1,52 @@
+[
+  [
+    3,
+    [
+      925,
+      631,
+      1203,
+      864
+    ],
+    "The rear tire edge and tread are a few pixels out."
+  ],
+  [
+    14,
+    [
+      291,
+      562,
+      518,
+      725
+    ],
+    "The arch turns into the door too abruptly."
+  ],
+  [
+    97,
+    [
+      328,
+      400,
+      735,
+      618
+    ],
+    "The reflected line bends too much across the trunk."
+  ],
+  [
+    19,
+    [
+      840,
+      440,
+      1133,
+      773
+    ],
+    "Hood edge looks sharp. Lamp bowls lose contrast."
+  ],
+  [
+    8,
+    [
+      429,
+      307,
+      1031,
+      560
+    ],
+    "Glare across the rear glass hides the cabin."
+  ]
+]

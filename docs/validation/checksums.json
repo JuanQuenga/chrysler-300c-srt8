@@ -1,0 +1,14 @@
+[
+  {
+    "file": "snapshot.glb",
+    "bytes": 110574996,
+    "sha256": "b12205a0acd9f45ac5d18283506ac5ddc2ed2f5315b3700e687722c8f260378c",
+    "bin_sha256": "0f4808ebf875bd1fd3ef50a4d670887a2b57f8547a3f8c79ef7980d48def07bc"
+  },
+  {
+    "file": "SRT8.glb",
+    "bytes": 122095176,
+    "sha256": "88100f76da86433e812e6bbce6582ab5d3e6709b15cbdf10a56242845db9f733",
+    "bin_sha256": "ccce8d878258702f999858787d319e50139315b3058542741671c4a32bf6202d"
+  }
+]

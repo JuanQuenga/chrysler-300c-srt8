@@ -1,0 +1,3685 @@
+{
+ "0": {
+  "multi": {
+   "all": {
+    "bias": 4.0,
+    "medianAbs": 24.0,
+    "p90Abs": 181.1,
+    "robustSigma": 36.0
+   },
+   "paint": {
+    "bias": -0.2,
+    "medianAbs": 19.7,
+    "p90Abs": 83.4,
+    "robustSigma": 29.1
+   },
+   "tire": {
+    "bias": 6.7,
+    "medianAbs": 15.2,
+    "p90Abs": 42.2,
+    "robustSigma": 19.0
+   },
+   "alloy": {
+    "bias": 1.4,
+    "medianAbs": 26.1,
+    "p90Abs": 64.9,
+    "robustSigma": 38.1
+   },
+   "glass": {
+    "bias": 254.0,
+    "medianAbs": 254.0,
+    "p90Abs": 731.4,
+    "robustSigma": 285.4
+   },
+   "lamp": {
+    "bias": 0.6,
+    "medianAbs": 9.2,
+    "p90Abs": 62.5,
+    "robustSigma": 13.6
+   },
+   "grille": {
+    "bias": 7.0,
+    "medianAbs": 23.1,
+    "p90Abs": 270.2,
+    "robustSigma": 25.6
+   },
+   "black": {
+    "bias": -3.5,
+    "medianAbs": 22.2,
+    "p90Abs": 56.8,
+    "robustSigma": 34.5
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 30.1,
+    "medianAbs": 38.0,
+    "p90Abs": 238.2,
+    "robustSigma": 57.8
+   },
+   "paint": {
+    "bias": 21.1,
+    "medianAbs": 29.1,
+    "p90Abs": 82.7,
+    "robustSigma": 44.9
+   },
+   "tire": {
+    "bias": 4.2,
+    "medianAbs": 9.5,
+    "p90Abs": 26.4,
+    "robustSigma": 13.3
+   },
+   "alloy": {
+    "bias": 31.0,
+    "medianAbs": 31.4,
+    "p90Abs": 86.3,
+    "robustSigma": 32.4
+   },
+   "glass": {
+    "bias": 285.4,
+    "medianAbs": 285.4,
+    "p90Abs": 396.9,
+    "robustSigma": 128.1
+   },
+   "lamp": {
+    "bias": -25.2,
+    "medianAbs": 26.3,
+    "p90Abs": 46.5,
+    "robustSigma": 9.0
+   },
+   "grille": {
+    "bias": 37.0,
+    "medianAbs": 56.6,
+    "p90Abs": 237.4,
+    "robustSigma": 31.7
+   },
+   "black": {
+    "bias": 110.8,
+    "medianAbs": 115.5,
+    "p90Abs": 147.4,
+    "robustSigma": 42.9
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -55.9,
+    "medianAbs": 82.8,
+    "p90Abs": 217.4,
+    "robustSigma": 106.7
+   },
+   "paint": {
+    "bias": -76.9,
+    "medianAbs": 97.7,
+    "p90Abs": 213.2,
+    "robustSigma": 98.7
+   },
+   "tire": {
+    "bias": -18.2,
+    "medianAbs": 27.6,
+    "p90Abs": 84.9,
+    "robustSigma": 39.4
+   },
+   "alloy": {
+    "bias": -14.3,
+    "medianAbs": 30.7,
+    "p90Abs": 101.5,
+    "robustSigma": 46.0
+   },
+   "glass": {
+    "bias": -4.4,
+    "medianAbs": 93.8,
+    "p90Abs": 207.6,
+    "robustSigma": 140.5
+   },
+   "lamp": {
+    "bias": -111.9,
+    "medianAbs": 111.9,
+    "p90Abs": 124.6,
+    "robustSigma": 9.8
+   },
+   "grille": {
+    "bias": 20.9,
+    "medianAbs": 42.4,
+    "p90Abs": 257.6,
+    "robustSigma": 34.7
+   },
+   "black": {
+    "bias": -192.1,
+    "medianAbs": 192.1,
+    "p90Abs": 254.2,
+    "robustSigma": 49.7
+   }
+  }
+ },
+ "1": {
+  "multi": {
+   "all": {
+    "bias": 12.1,
+    "medianAbs": 25.0,
+    "p90Abs": 120.4,
+    "robustSigma": 36.8
+   },
+   "paint": {
+    "bias": 10.3,
+    "medianAbs": 21.2,
+    "p90Abs": 71.1,
+    "robustSigma": 30.8
+   },
+   "tire": {
+    "bias": 15.3,
+    "medianAbs": 22.6,
+    "p90Abs": 47.8,
+    "robustSigma": 27.7
+   },
+   "alloy": {
+    "bias": 25.6,
+    "medianAbs": 29.0,
+    "p90Abs": 60.0,
+    "robustSigma": 26.1
+   },
+   "glass": {
+    "bias": 176.8,
+    "medianAbs": 176.8,
+    "p90Abs": 563.8,
+    "robustSigma": 248.7
+   },
+   "lamp": {
+    "bias": 2.7,
+    "medianAbs": 6.6,
+    "p90Abs": 12.0,
+    "robustSigma": 9.5
+   },
+   "grille": {
+    "bias": 53.0,
+    "medianAbs": 65.0,
+    "p90Abs": 257.3,
+    "robustSigma": 37.9
+   },
+   "black": {
+    "bias": 15.3,
+    "medianAbs": 23.6,
+    "p90Abs": 48.2,
+    "robustSigma": 15.9
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 24.8,
+    "medianAbs": 38.7,
+    "p90Abs": 154.8,
+    "robustSigma": 51.4
+   },
+   "paint": {
+    "bias": 24.4,
+    "medianAbs": 32.8,
+    "p90Abs": 69.2,
+    "robustSigma": 41.5
+   },
+   "tire": {
+    "bias": -0.7,
+    "medianAbs": 8.0,
+    "p90Abs": 48.1,
+    "robustSigma": 11.8
+   },
+   "alloy": {
+    "bias": 5.5,
+    "medianAbs": 19.4,
+    "p90Abs": 78.7,
+    "robustSigma": 27.2
+   },
+   "glass": {
+    "bias": 270.0,
+    "medianAbs": 270.0,
+    "p90Abs": 423.0,
+    "robustSigma": 185.9
+   },
+   "lamp": {
+    "bias": -30.7,
+    "medianAbs": 30.7,
+    "p90Abs": 59.1,
+    "robustSigma": 26.3
+   },
+   "grille": {
+    "bias": 43.8,
+    "medianAbs": 50.1,
+    "p90Abs": 256.2,
+    "robustSigma": 24.1
+   },
+   "black": {
+    "bias": 95.7,
+    "medianAbs": 95.7,
+    "p90Abs": 113.3,
+    "robustSigma": 22.7
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -13.1,
+    "medianAbs": 55.3,
+    "p90Abs": 174.9,
+    "robustSigma": 75.2
+   },
+   "paint": {
+    "bias": -31.8,
+    "medianAbs": 51.9,
+    "p90Abs": 114.8,
+    "robustSigma": 58.4
+   },
+   "tire": {
+    "bias": 30.2,
+    "medianAbs": 36.8,
+    "p90Abs": 93.5,
+    "robustSigma": 53.8
+   },
+   "alloy": {
+    "bias": 47.0,
+    "medianAbs": 55.7,
+    "p90Abs": 181.0,
+    "robustSigma": 62.3
+   },
+   "glass": {
+    "bias": 76.2,
+    "medianAbs": 79.7,
+    "p90Abs": 288.2,
+    "robustSigma": 176.6
+   },
+   "lamp": {
+    "bias": -37.0,
+    "medianAbs": 38.6,
+    "p90Abs": 53.8,
+    "robustSigma": 8.1
+   },
+   "grille": {
+    "bias": 146.2,
+    "medianAbs": 156.7,
+    "p90Abs": 203.0,
+    "robustSigma": 35.5
+   },
+   "black": {
+    "bias": -49.1,
+    "medianAbs": 50.6,
+    "p90Abs": 131.6,
+    "robustSigma": 13.8
+   }
+  }
+ },
+ "2": {
+  "multi": {
+   "all": {
+    "bias": 0.3,
+    "medianAbs": 18.5,
+    "p90Abs": 89.6,
+    "robustSigma": 27.5
+   },
+   "paint": {
+    "bias": -1.8,
+    "medianAbs": 14.5,
+    "p90Abs": 45.4,
+    "robustSigma": 20.9
+   },
+   "tire": {
+    "bias": 15.7,
+    "medianAbs": 21.8,
+    "p90Abs": 41.1,
+    "robustSigma": 19.6
+   },
+   "alloy": {
+    "bias": 16.4,
+    "medianAbs": 20.7,
+    "p90Abs": 39.2,
+    "robustSigma": 20.4
+   },
+   "glass": {
+    "bias": 68.9,
+    "medianAbs": 70.5,
+    "p90Abs": 481.4,
+    "robustSigma": 102.2
+   },
+   "lamp": {
+    "bias": 1.8,
+    "medianAbs": 10.7,
+    "p90Abs": 25.1,
+    "robustSigma": 15.4
+   },
+   "grille": {
+    "bias": 29.2,
+    "medianAbs": 29.4,
+    "p90Abs": 56.5,
+    "robustSigma": 23.9
+   },
+   "black": {
+    "bias": -4.7,
+    "medianAbs": 5.7,
+    "p90Abs": 16.5,
+    "robustSigma": 6.7
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 17.0,
+    "medianAbs": 30.8,
+    "p90Abs": 82.0,
+    "robustSigma": 39.4
+   },
+   "paint": {
+    "bias": 18.0,
+    "medianAbs": 26.5,
+    "p90Abs": 54.0,
+    "robustSigma": 30.6
+   },
+   "tire": {
+    "bias": -6.4,
+    "medianAbs": 12.5,
+    "p90Abs": 48.2,
+    "robustSigma": 20.5
+   },
+   "alloy": {
+    "bias": -5.7,
+    "medianAbs": 22.4,
+    "p90Abs": 70.7,
+    "robustSigma": 33.1
+   },
+   "glass": {
+    "bias": 68.9,
+    "medianAbs": 68.9,
+    "p90Abs": 236.2,
+    "robustSigma": 45.7
+   },
+   "lamp": {
+    "bias": 2.5,
+    "medianAbs": 15.8,
+    "p90Abs": 34.7,
+    "robustSigma": 21.7
+   },
+   "grille": {
+    "bias": 115.2,
+    "medianAbs": 115.2,
+    "p90Abs": 133.2,
+    "robustSigma": 18.5
+   },
+   "black": {
+    "bias": 64.1,
+    "medianAbs": 64.1,
+    "p90Abs": 68.1,
+    "robustSigma": 2.9
+   }
+  },
+  "any": {
+   "all": {
+    "bias": 1.2,
+    "medianAbs": 27.6,
+    "p90Abs": 85.5,
+    "robustSigma": 41.3
+   },
+   "paint": {
+    "bias": -4.8,
+    "medianAbs": 24.7,
+    "p90Abs": 61.9,
+    "robustSigma": 34.7
+   },
+   "tire": {
+    "bias": 26.3,
+    "medianAbs": 27.2,
+    "p90Abs": 52.8,
+    "robustSigma": 19.1
+   },
+   "alloy": {
+    "bias": 15.1,
+    "medianAbs": 22.0,
+    "p90Abs": 60.7,
+    "robustSigma": 24.1
+   },
+   "glass": {
+    "bias": 5.6,
+    "medianAbs": 43.3,
+    "p90Abs": 134.9,
+    "robustSigma": 69.3
+   },
+   "lamp": {
+    "bias": -14.4,
+    "medianAbs": 14.4,
+    "p90Abs": 56.3,
+    "robustSigma": 24.6
+   },
+   "grille": {
+    "bias": 305.9,
+    "medianAbs": 305.9,
+    "p90Abs": 329.7,
+    "robustSigma": 27.3
+   },
+   "black": {
+    "bias": -37.1,
+    "medianAbs": 37.1,
+    "p90Abs": 45.4,
+    "robustSigma": 6.5
+   }
+  }
+ },
+ "3": {
+  "multi": {
+   "all": {
+    "bias": 1.3,
+    "medianAbs": 22.1,
+    "p90Abs": 95.4,
+    "robustSigma": 33.0
+   },
+   "paint": {
+    "bias": -2.2,
+    "medianAbs": 16.9,
+    "p90Abs": 42.0,
+    "robustSigma": 24.0
+   },
+   "tire": {
+    "bias": 16.9,
+    "medianAbs": 23.6,
+    "p90Abs": 51.7,
+    "robustSigma": 18.5
+   },
+   "alloy": {
+    "bias": 14.1,
+    "medianAbs": 18.3,
+    "p90Abs": 36.3,
+    "robustSigma": 20.4
+   },
+   "glass": {
+    "bias": 88.6,
+    "medianAbs": 88.6,
+    "p90Abs": 473.3,
+    "robustSigma": 117.6
+   },
+   "lamp": {
+    "bias": 123.5,
+    "medianAbs": 123.5,
+    "p90Abs": 139.0,
+    "robustSigma": 15.7
+   },
+   "tail": {},
+   "black": {
+    "bias": 1.1,
+    "medianAbs": 7.2,
+    "p90Abs": 37.2,
+    "robustSigma": 10.6
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 9.1,
+    "medianAbs": 30.2,
+    "p90Abs": 75.7,
+    "robustSigma": 40.6
+   },
+   "paint": {
+    "bias": 8.8,
+    "medianAbs": 30.8,
+    "p90Abs": 72.6,
+    "robustSigma": 42.5
+   },
+   "tire": {
+    "bias": -4.7,
+    "medianAbs": 7.7,
+    "p90Abs": 41.5,
+    "robustSigma": 11.5
+   },
+   "alloy": {
+    "bias": -1.4,
+    "medianAbs": 17.2,
+    "p90Abs": 62.4,
+    "robustSigma": 25.4
+   },
+   "glass": {
+    "bias": 43.7,
+    "medianAbs": 43.7,
+    "p90Abs": 85.7,
+    "robustSigma": 12.7
+   },
+   "lamp": {
+    "bias": 1.7,
+    "medianAbs": 2.1,
+    "p90Abs": 7.7,
+    "robustSigma": 3.7
+   },
+   "tail": {},
+   "black": {
+    "bias": 41.3,
+    "medianAbs": 41.6,
+    "p90Abs": 52.3,
+    "robustSigma": 12.4
+   }
+  },
+  "any": {
+   "all": {
+    "bias": 4.7,
+    "medianAbs": 22.2,
+    "p90Abs": 74.3,
+    "robustSigma": 33.6
+   },
+   "paint": {
+    "bias": 12.0,
+    "medianAbs": 21.2,
+    "p90Abs": 69.4,
+    "robustSigma": 29.8
+   },
+   "tire": {
+    "bias": 15.0,
+    "medianAbs": 18.7,
+    "p90Abs": 55.7,
+    "robustSigma": 17.7
+   },
+   "alloy": {
+    "bias": 1.7,
+    "medianAbs": 13.0,
+    "p90Abs": 41.7,
+    "robustSigma": 19.0
+   },
+   "glass": {
+    "bias": -12.5,
+    "medianAbs": 19.2,
+    "p90Abs": 56.8,
+    "robustSigma": 12.8
+   },
+   "lamp": {
+    "bias": -44.0,
+    "medianAbs": 44.0,
+    "p90Abs": 63.5,
+    "robustSigma": 16.7
+   },
+   "tail": {},
+   "black": {
+    "bias": -17.5,
+    "medianAbs": 19.2,
+    "p90Abs": 48.1,
+    "robustSigma": 21.3
+   }
+  }
+ },
+ "4": {
+  "multi": {
+   "all": {
+    "bias": -0.2,
+    "medianAbs": 15.7,
+    "p90Abs": 55.3,
+    "robustSigma": 23.4
+   },
+   "paint": {
+    "bias": 0.9,
+    "medianAbs": 13.9,
+    "p90Abs": 39.7,
+    "robustSigma": 20.5
+   },
+   "tire": {
+    "bias": 4.9,
+    "medianAbs": 24.0,
+    "p90Abs": 67.7,
+    "robustSigma": 30.6
+   },
+   "alloy": {
+    "bias": 4.2,
+    "medianAbs": 13.3,
+    "p90Abs": 36.0,
+    "robustSigma": 20.4
+   },
+   "glass": {
+    "bias": 15.6,
+    "medianAbs": 28.4,
+    "p90Abs": 92.8,
+    "robustSigma": 36.1
+   },
+   "tail": {
+    "bias": 25.7,
+    "medianAbs": 25.7,
+    "p90Abs": 33.1,
+    "robustSigma": 5.4
+   },
+   "black": {
+    "bias": -3.3,
+    "medianAbs": 6.9,
+    "p90Abs": 21.4,
+    "robustSigma": 10.8
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -3.4,
+    "medianAbs": 20.7,
+    "p90Abs": 61.4,
+    "robustSigma": 30.2
+   },
+   "paint": {
+    "bias": 5.0,
+    "medianAbs": 24.1,
+    "p90Abs": 55.4,
+    "robustSigma": 34.3
+   },
+   "tire": {
+    "bias": -8.8,
+    "medianAbs": 12.5,
+    "p90Abs": 48.1,
+    "robustSigma": 16.2
+   },
+   "alloy": {
+    "bias": -6.6,
+    "medianAbs": 18.2,
+    "p90Abs": 51.4,
+    "robustSigma": 26.0
+   },
+   "glass": {
+    "bias": -5.3,
+    "medianAbs": 6.6,
+    "p90Abs": 24.9,
+    "robustSigma": 10.8
+   },
+   "tail": {
+    "bias": 3.1,
+    "medianAbs": 4.0,
+    "p90Abs": 7.0,
+    "robustSigma": 2.5
+   },
+   "black": {
+    "bias": -4.6,
+    "medianAbs": 14.5,
+    "p90Abs": 23.7,
+    "robustSigma": 21.3
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -5.8,
+    "medianAbs": 41.8,
+    "p90Abs": 102.6,
+    "robustSigma": 67.2
+   },
+   "paint": {
+    "bias": 15.6,
+    "medianAbs": 39.3,
+    "p90Abs": 97.9,
+    "robustSigma": 39.4
+   },
+   "tire": {
+    "bias": -12.5,
+    "medianAbs": 47.3,
+    "p90Abs": 86.2,
+    "robustSigma": 80.6
+   },
+   "alloy": {
+    "bias": 14.3,
+    "medianAbs": 43.0,
+    "p90Abs": 87.4,
+    "robustSigma": 49.0
+   },
+   "glass": {
+    "bias": -45.5,
+    "medianAbs": 45.5,
+    "p90Abs": 87.4,
+    "robustSigma": 36.2
+   },
+   "tail": {
+    "bias": -44.2,
+    "medianAbs": 44.2,
+    "p90Abs": 56.5,
+    "robustSigma": 10.9
+   },
+   "black": {
+    "bias": -43.2,
+    "medianAbs": 44.8,
+    "p90Abs": 99.0,
+    "robustSigma": 31.1
+   }
+  }
+ },
+ "5": {
+  "multi": {
+   "all": {
+    "bias": 3.2,
+    "medianAbs": 17.1,
+    "p90Abs": 59.7,
+    "robustSigma": 25.1
+   },
+   "paint": {
+    "bias": 5.0,
+    "medianAbs": 16.5,
+    "p90Abs": 41.8,
+    "robustSigma": 25.6
+   },
+   "tire": {
+    "bias": 1.1,
+    "medianAbs": 10.8,
+    "p90Abs": 54.9,
+    "robustSigma": 15.6
+   },
+   "alloy": {
+    "bias": -1.0,
+    "medianAbs": 13.7,
+    "p90Abs": 35.9,
+    "robustSigma": 20.7
+   },
+   "glass": {
+    "bias": 37.6,
+    "medianAbs": 39.8,
+    "p90Abs": 101.7,
+    "robustSigma": 41.6
+   },
+   "tail": {
+    "bias": 3.4,
+    "medianAbs": 4.2,
+    "p90Abs": 17.3,
+    "robustSigma": 6.4
+   },
+   "black": {
+    "bias": 4.7,
+    "medianAbs": 6.1,
+    "p90Abs": 16.1,
+    "robustSigma": 7.4
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 14.6,
+    "medianAbs": 35.0,
+    "p90Abs": 80.6,
+    "robustSigma": 52.6
+   },
+   "paint": {
+    "bias": 15.8,
+    "medianAbs": 24.9,
+    "p90Abs": 56.8,
+    "robustSigma": 37.4
+   },
+   "tire": {
+    "bias": -32.1,
+    "medianAbs": 32.3,
+    "p90Abs": 55.6,
+    "robustSigma": 10.9
+   },
+   "alloy": {
+    "bias": -30.9,
+    "medianAbs": 37.9,
+    "p90Abs": 69.7,
+    "robustSigma": 21.5
+   },
+   "glass": {
+    "bias": 75.5,
+    "medianAbs": 75.5,
+    "p90Abs": 90.4,
+    "robustSigma": 13.5
+   },
+   "tail": {
+    "bias": 37.0,
+    "medianAbs": 37.0,
+    "p90Abs": 56.4,
+    "robustSigma": 22.3
+   },
+   "black": {
+    "bias": 80.3,
+    "medianAbs": 80.4,
+    "p90Abs": 88.2,
+    "robustSigma": 7.8
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -4.5,
+    "medianAbs": 20.1,
+    "p90Abs": 84.3,
+    "robustSigma": 28.1
+   },
+   "paint": {
+    "bias": -11.6,
+    "medianAbs": 20.6,
+    "p90Abs": 52.8,
+    "robustSigma": 21.6
+   },
+   "tire": {
+    "bias": -2.3,
+    "medianAbs": 12.3,
+    "p90Abs": 39.1,
+    "robustSigma": 18.5
+   },
+   "alloy": {
+    "bias": -7.2,
+    "medianAbs": 12.7,
+    "p90Abs": 38.5,
+    "robustSigma": 18.3
+   },
+   "glass": {
+    "bias": 17.8,
+    "medianAbs": 17.8,
+    "p90Abs": 108.4,
+    "robustSigma": 11.6
+   },
+   "tail": {
+    "bias": 101.2,
+    "medianAbs": 101.2,
+    "p90Abs": 144.5,
+    "robustSigma": 30.4
+   },
+   "black": {
+    "bias": 13.0,
+    "medianAbs": 13.4,
+    "p90Abs": 21.0,
+    "robustSigma": 6.2
+   }
+  }
+ },
+ "6": {
+  "multi": {
+   "all": {
+    "bias": 9.2,
+    "medianAbs": 22.5,
+    "p90Abs": 77.0,
+    "robustSigma": 30.5
+   },
+   "paint": {
+    "bias": 14.5,
+    "medianAbs": 23.6,
+    "p90Abs": 58.3,
+    "robustSigma": 29.2
+   },
+   "tire": {
+    "bias": -3.5,
+    "medianAbs": 13.6,
+    "p90Abs": 66.7,
+    "robustSigma": 19.8
+   },
+   "alloy": {
+    "bias": -1.7,
+    "medianAbs": 13.7,
+    "p90Abs": 39.9,
+    "robustSigma": 21.0
+   },
+   "glass": {
+    "bias": 29.6,
+    "medianAbs": 32.3,
+    "p90Abs": 241.0,
+    "robustSigma": 64.9
+   },
+   "tail": {
+    "bias": 36.0,
+    "medianAbs": 36.0,
+    "p90Abs": 57.6,
+    "robustSigma": 15.4
+   },
+   "black": {
+    "bias": -6.6,
+    "medianAbs": 11.1,
+    "p90Abs": 27.6,
+    "robustSigma": 12.2
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 44.3,
+    "medianAbs": 47.7,
+    "p90Abs": 144.7,
+    "robustSigma": 41.8
+   },
+   "paint": {
+    "bias": 44.4,
+    "medianAbs": 45.6,
+    "p90Abs": 81.1,
+    "robustSigma": 26.0
+   },
+   "tire": {
+    "bias": -4.6,
+    "medianAbs": 10.4,
+    "p90Abs": 26.0,
+    "robustSigma": 14.9
+   },
+   "alloy": {
+    "bias": 1.1,
+    "medianAbs": 17.5,
+    "p90Abs": 73.2,
+    "robustSigma": 25.6
+   },
+   "glass": {
+    "bias": 154.9,
+    "medianAbs": 154.9,
+    "p90Abs": 296.7,
+    "robustSigma": 58.1
+   },
+   "tail": {
+    "bias": 40.7,
+    "medianAbs": 40.7,
+    "p90Abs": 63.1,
+    "robustSigma": 11.1
+   },
+   "black": {
+    "bias": 129.0,
+    "medianAbs": 129.1,
+    "p90Abs": 156.0,
+    "robustSigma": 26.1
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -13.5,
+    "medianAbs": 52.0,
+    "p90Abs": 140.2,
+    "robustSigma": 75.9
+   },
+   "paint": {
+    "bias": -18.5,
+    "medianAbs": 54.5,
+    "p90Abs": 117.6,
+    "robustSigma": 75.8
+   },
+   "tire": {
+    "bias": 12.5,
+    "medianAbs": 26.4,
+    "p90Abs": 73.1,
+    "robustSigma": 36.2
+   },
+   "alloy": {
+    "bias": 23.4,
+    "medianAbs": 33.6,
+    "p90Abs": 75.9,
+    "robustSigma": 34.0
+   },
+   "glass": {
+    "bias": -26.1,
+    "medianAbs": 90.2,
+    "p90Abs": 235.4,
+    "robustSigma": 95.2
+   },
+   "tail": {
+    "bias": 29.7,
+    "medianAbs": 29.7,
+    "p90Abs": 48.9,
+    "robustSigma": 16.4
+   },
+   "black": {
+    "bias": -76.3,
+    "medianAbs": 76.3,
+    "p90Abs": 86.4,
+    "robustSigma": 9.2
+   }
+  }
+ },
+ "7": {
+  "multi": {
+   "all": {
+    "bias": 24.8,
+    "medianAbs": 49.2,
+    "p90Abs": 159.9,
+    "robustSigma": 61.7
+   },
+   "paint": {
+    "bias": 26.9,
+    "medianAbs": 44.2,
+    "p90Abs": 126.0,
+    "robustSigma": 57.9
+   },
+   "tire": {
+    "bias": 13.1,
+    "medianAbs": 41.1,
+    "p90Abs": 174.2,
+    "robustSigma": 50.3
+   },
+   "alloy": {
+    "bias": 22.6,
+    "medianAbs": 45.9,
+    "p90Abs": 172.7,
+    "robustSigma": 52.3
+   },
+   "glass": {
+    "bias": 106.6,
+    "medianAbs": 131.5,
+    "p90Abs": 412.6,
+    "robustSigma": 194.8
+   },
+   "tail": {
+    "bias": 50.9,
+    "medianAbs": 50.9,
+    "p90Abs": 61.3,
+    "robustSigma": 11.5
+   },
+   "grille": {
+    "bias": 121.6,
+    "medianAbs": 122.8,
+    "p90Abs": 140.5,
+    "robustSigma": 5.8
+   },
+   "black": {
+    "bias": -72.6,
+    "medianAbs": 72.9,
+    "p90Abs": 86.9,
+    "robustSigma": 11.8
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 8.8,
+    "medianAbs": 32.0,
+    "p90Abs": 111.1,
+    "robustSigma": 46.4
+   },
+   "paint": {
+    "bias": 5.1,
+    "medianAbs": 27.8,
+    "p90Abs": 70.3,
+    "robustSigma": 38.9
+   },
+   "tire": {
+    "bias": -26.8,
+    "medianAbs": 26.8,
+    "p90Abs": 118.4,
+    "robustSigma": 21.8
+   },
+   "alloy": {
+    "bias": -25.4,
+    "medianAbs": 34.0,
+    "p90Abs": 134.6,
+    "robustSigma": 36.2
+   },
+   "glass": {
+    "bias": 144.8,
+    "medianAbs": 144.8,
+    "p90Abs": 222.1,
+    "robustSigma": 79.1
+   },
+   "tail": {
+    "bias": 28.8,
+    "medianAbs": 28.8,
+    "p90Abs": 36.7,
+    "robustSigma": 4.1
+   },
+   "grille": {
+    "bias": -23.7,
+    "medianAbs": 23.7,
+    "p90Abs": 37.5,
+    "robustSigma": 11.5
+   },
+   "black": {
+    "bias": 11.9,
+    "medianAbs": 13.9,
+    "p90Abs": 35.9,
+    "robustSigma": 18.5
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -37.1,
+    "medianAbs": 68.1,
+    "p90Abs": 384.0,
+    "robustSigma": 108.5
+   },
+   "paint": {
+    "bias": -27.1,
+    "medianAbs": 66.3,
+    "p90Abs": 353.3,
+    "robustSigma": 104.5
+   },
+   "tire": {
+    "bias": -24.2,
+    "medianAbs": 24.2,
+    "p90Abs": 548.8,
+    "robustSigma": 57.5
+   },
+   "alloy": {
+    "bias": -78.8,
+    "medianAbs": 81.0,
+    "p90Abs": 574.4,
+    "robustSigma": 62.4
+   },
+   "glass": {
+    "bias": -16.7,
+    "medianAbs": 63.4,
+    "p90Abs": 399.6,
+    "robustSigma": 106.8
+   },
+   "tail": {
+    "bias": -3.9,
+    "medianAbs": 13.3,
+    "p90Abs": 36.8,
+    "robustSigma": 21.0
+   },
+   "grille": {
+    "bias": 0.1,
+    "medianAbs": 14.1,
+    "p90Abs": 287.6,
+    "robustSigma": 20.9
+   },
+   "black": {
+    "bias": -307.6,
+    "medianAbs": 307.6,
+    "p90Abs": 332.7,
+    "robustSigma": 19.5
+   }
+  }
+ },
+ "8": {
+  "multi": {
+   "all": {
+    "bias": 27.4,
+    "medianAbs": 35.1,
+    "p90Abs": 118.5,
+    "robustSigma": 36.2
+   },
+   "paint": {
+    "bias": 29.0,
+    "medianAbs": 30.6,
+    "p90Abs": 102.6,
+    "robustSigma": 31.0
+   },
+   "tire": {
+    "bias": 28.3,
+    "medianAbs": 41.0,
+    "p90Abs": 78.3,
+    "robustSigma": 39.4
+   },
+   "alloy": {
+    "bias": -22.9,
+    "medianAbs": 46.8,
+    "p90Abs": 167.0,
+    "robustSigma": 64.8
+   },
+   "glass": {
+    "bias": 49.8,
+    "medianAbs": 66.4,
+    "p90Abs": 142.5,
+    "robustSigma": 51.4
+   },
+   "tail": {
+    "bias": 33.4,
+    "medianAbs": 33.4,
+    "p90Abs": 58.7,
+    "robustSigma": 19.0
+   },
+   "grille": {
+    "bias": 6.6,
+    "medianAbs": 6.6,
+    "p90Abs": 18.3,
+    "robustSigma": 5.1
+   },
+   "black": {
+    "bias": -50.2,
+    "medianAbs": 50.2,
+    "p90Abs": 210.2,
+    "robustSigma": 52.7
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -6.9,
+    "medianAbs": 24.4,
+    "p90Abs": 92.7,
+    "robustSigma": 38.4
+   },
+   "paint": {
+    "bias": -11.7,
+    "medianAbs": 20.2,
+    "p90Abs": 55.7,
+    "robustSigma": 35.1
+   },
+   "tire": {
+    "bias": -43.0,
+    "medianAbs": 43.0,
+    "p90Abs": 87.3,
+    "robustSigma": 25.9
+   },
+   "alloy": {
+    "bias": -77.8,
+    "medianAbs": 77.8,
+    "p90Abs": 163.1,
+    "robustSigma": 82.1
+   },
+   "glass": {
+    "bias": 68.2,
+    "medianAbs": 73.6,
+    "p90Abs": 100.7,
+    "robustSigma": 40.2
+   },
+   "tail": {
+    "bias": 12.0,
+    "medianAbs": 13.2,
+    "p90Abs": 27.4,
+    "robustSigma": 5.5
+   },
+   "grille": {
+    "bias": 24.0,
+    "medianAbs": 24.7,
+    "p90Abs": 28.1,
+    "robustSigma": 5.2
+   },
+   "black": {
+    "bias": -10.6,
+    "medianAbs": 75.3,
+    "p90Abs": 102.6,
+    "robustSigma": 103.1
+   }
+  },
+  "any": {
+   "all": {
+    "bias": 18.9,
+    "medianAbs": 51.0,
+    "p90Abs": 174.3,
+    "robustSigma": 64.9
+   },
+   "paint": {
+    "bias": 16.8,
+    "medianAbs": 38.1,
+    "p90Abs": 122.3,
+    "robustSigma": 53.3
+   },
+   "tire": {
+    "bias": 18.8,
+    "medianAbs": 49.7,
+    "p90Abs": 92.0,
+    "robustSigma": 69.7
+   },
+   "alloy": {
+    "bias": -21.7,
+    "medianAbs": 39.3,
+    "p90Abs": 127.5,
+    "robustSigma": 58.7
+   },
+   "glass": {
+    "bias": 152.5,
+    "medianAbs": 157.9,
+    "p90Abs": 218.6,
+    "robustSigma": 60.5
+   },
+   "tail": {
+    "bias": -15.9,
+    "medianAbs": 16.6,
+    "p90Abs": 25.8,
+    "robustSigma": 9.7
+   },
+   "grille": {
+    "bias": 21.9,
+    "medianAbs": 22.4,
+    "p90Abs": 26.1,
+    "robustSigma": 5.7
+   },
+   "black": {
+    "bias": -31.5,
+    "medianAbs": 116.4,
+    "p90Abs": 188.5,
+    "robustSigma": 125.9
+   }
+  }
+ },
+ "9": {
+  "multi": {
+   "all": {
+    "bias": -12.7,
+    "medianAbs": 18.6,
+    "p90Abs": 186.8,
+    "robustSigma": 27.3
+   },
+   "paint": {
+    "bias": -2.4,
+    "medianAbs": 11.7,
+    "p90Abs": 37.6,
+    "robustSigma": 17.0
+   },
+   "tire": {},
+   "alloy": {
+    "bias": 2.0,
+    "medianAbs": 4.7,
+    "p90Abs": 9.0,
+    "robustSigma": 5.4
+   },
+   "glass": {
+    "bias": -158.6,
+    "medianAbs": 158.6,
+    "p90Abs": 229.1,
+    "robustSigma": 61.1
+   },
+   "tail": {
+    "bias": -26.5,
+    "medianAbs": 26.5,
+    "p90Abs": 40.7,
+    "robustSigma": 10.2
+   },
+   "grille": {
+    "bias": 1.1,
+    "medianAbs": 2.8,
+    "p90Abs": 6.8,
+    "robustSigma": 3.9
+   },
+   "black": {
+    "bias": -282.7,
+    "medianAbs": 282.7,
+    "p90Abs": 428.2,
+    "robustSigma": 6.8
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -7.4,
+    "medianAbs": 14.9,
+    "p90Abs": 73.0,
+    "robustSigma": 21.8
+   },
+   "paint": {
+    "bias": -2.1,
+    "medianAbs": 9.9,
+    "p90Abs": 38.0,
+    "robustSigma": 14.1
+   },
+   "tire": {},
+   "alloy": {
+    "bias": 5.7,
+    "medianAbs": 6.0,
+    "p90Abs": 11.6,
+    "robustSigma": 2.9
+   },
+   "glass": {
+    "bias": -48.7,
+    "medianAbs": 48.7,
+    "p90Abs": 89.7,
+    "robustSigma": 37.2
+   },
+   "tail": {
+    "bias": -7.8,
+    "medianAbs": 9.4,
+    "p90Abs": 37.5,
+    "robustSigma": 17.4
+   },
+   "grille": {
+    "bias": 5.2,
+    "medianAbs": 5.7,
+    "p90Abs": 10.6,
+    "robustSigma": 3.1
+   },
+   "black": {
+    "bias": -63.7,
+    "medianAbs": 63.7,
+    "p90Abs": 147.0,
+    "robustSigma": 21.8
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -12.5,
+    "medianAbs": 49.9,
+    "p90Abs": 627.3,
+    "robustSigma": 78.7
+   },
+   "paint": {
+    "bias": 7.8,
+    "medianAbs": 34.3,
+    "p90Abs": 98.1,
+    "robustSigma": 48.9
+   },
+   "tire": {},
+   "alloy": {
+    "bias": 8.4,
+    "medianAbs": 8.8,
+    "p90Abs": 43.4,
+    "robustSigma": 5.0
+   },
+   "glass": {
+    "bias": -567.9,
+    "medianAbs": 567.9,
+    "p90Abs": 754.7,
+    "robustSigma": 143.8
+   },
+   "tail": {
+    "bias": -84.7,
+    "medianAbs": 84.7,
+    "p90Abs": 128.5,
+    "robustSigma": 41.1
+   },
+   "grille": {
+    "bias": 6.0,
+    "medianAbs": 7.6,
+    "p90Abs": 12.7,
+    "robustSigma": 6.2
+   },
+   "black": {
+    "bias": -931.5,
+    "medianAbs": 931.5,
+    "p90Abs": 1115.0,
+    "robustSigma": 14.2
+   }
+  }
+ },
+ "10": {
+  "multi": {
+   "all": {
+    "bias": 45.9,
+    "medianAbs": 47.3,
+    "p90Abs": 226.0,
+    "robustSigma": 54.8
+   },
+   "paint": {
+    "bias": 42.1,
+    "medianAbs": 42.8,
+    "p90Abs": 186.2,
+    "robustSigma": 41.7
+   },
+   "tire": {
+    "bias": 41.0,
+    "medianAbs": 41.2,
+    "p90Abs": 316.8,
+    "robustSigma": 29.0
+   },
+   "alloy": {
+    "bias": 42.4,
+    "medianAbs": 52.2,
+    "p90Abs": 297.3,
+    "robustSigma": 62.0
+   },
+   "glass": {
+    "bias": 167.3,
+    "medianAbs": 167.3,
+    "p90Abs": 280.7,
+    "robustSigma": 57.0
+   },
+   "tail": {
+    "bias": 18.3,
+    "medianAbs": 18.3,
+    "p90Abs": 34.4,
+    "robustSigma": 8.6
+   },
+   "grille": {
+    "bias": 34.5,
+    "medianAbs": 34.5,
+    "p90Abs": 43.6,
+    "robustSigma": 10.1
+   },
+   "black": {
+    "bias": 257.4,
+    "medianAbs": 257.4,
+    "p90Abs": 381.0,
+    "robustSigma": 95.4
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 24.8,
+    "medianAbs": 29.4,
+    "p90Abs": 192.8,
+    "robustSigma": 36.6
+   },
+   "paint": {
+    "bias": 18.1,
+    "medianAbs": 21.7,
+    "p90Abs": 101.0,
+    "robustSigma": 24.4
+   },
+   "tire": {
+    "bias": 18.3,
+    "medianAbs": 19.4,
+    "p90Abs": 48.1,
+    "robustSigma": 19.8
+   },
+   "alloy": {
+    "bias": 20.5,
+    "medianAbs": 34.2,
+    "p90Abs": 114.3,
+    "robustSigma": 55.9
+   },
+   "glass": {
+    "bias": 203.1,
+    "medianAbs": 203.1,
+    "p90Abs": 278.8,
+    "robustSigma": 64.6
+   },
+   "tail": {
+    "bias": 17.0,
+    "medianAbs": 17.0,
+    "p90Abs": 37.8,
+    "robustSigma": 17.6
+   },
+   "grille": {
+    "bias": 27.3,
+    "medianAbs": 27.3,
+    "p90Abs": 35.9,
+    "robustSigma": 5.5
+   },
+   "black": {
+    "bias": 208.2,
+    "medianAbs": 208.6,
+    "p90Abs": 312.9,
+    "robustSigma": 56.0
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -49.7,
+    "medianAbs": 77.9,
+    "p90Abs": 151.2,
+    "robustSigma": 75.9
+   },
+   "paint": {
+    "bias": -71.2,
+    "medianAbs": 74.3,
+    "p90Abs": 138.4,
+    "robustSigma": 56.1
+   },
+   "tire": {
+    "bias": 31.0,
+    "medianAbs": 35.4,
+    "p90Abs": 90.1,
+    "robustSigma": 15.6
+   },
+   "alloy": {
+    "bias": -20.2,
+    "medianAbs": 43.2,
+    "p90Abs": 139.7,
+    "robustSigma": 77.7
+   },
+   "glass": {
+    "bias": 133.2,
+    "medianAbs": 134.0,
+    "p90Abs": 173.7,
+    "robustSigma": 53.1
+   },
+   "tail": {
+    "bias": -86.0,
+    "medianAbs": 86.0,
+    "p90Abs": 98.6,
+    "robustSigma": 10.4
+   },
+   "grille": {
+    "bias": -102.3,
+    "medianAbs": 102.3,
+    "p90Abs": 124.2,
+    "robustSigma": 7.9
+   },
+   "black": {
+    "bias": 11.9,
+    "medianAbs": 13.8,
+    "p90Abs": 270.4,
+    "robustSigma": 11.9
+   }
+  }
+ },
+ "11": {
+  "multi": {
+   "all": {
+    "bias": 34.4,
+    "medianAbs": 40.9,
+    "p90Abs": 112.7,
+    "robustSigma": 41.2
+   },
+   "paint": {
+    "bias": 35.0,
+    "medianAbs": 39.2,
+    "p90Abs": 86.0,
+    "robustSigma": 33.1
+   },
+   "tire": {
+    "bias": 21.1,
+    "medianAbs": 25.7,
+    "p90Abs": 80.0,
+    "robustSigma": 27.8
+   },
+   "alloy": {
+    "bias": 21.1,
+    "medianAbs": 26.0,
+    "p90Abs": 82.2,
+    "robustSigma": 36.4
+   },
+   "glass": {
+    "bias": 114.5,
+    "medianAbs": 114.5,
+    "p90Abs": 191.2,
+    "robustSigma": 63.7
+   },
+   "tail": {
+    "bias": 18.8,
+    "medianAbs": 18.8,
+    "p90Abs": 28.5,
+    "robustSigma": 8.1
+   },
+   "grille": {
+    "bias": 37.4,
+    "medianAbs": 37.4,
+    "p90Abs": 85.1,
+    "robustSigma": 11.2
+   },
+   "black": {
+    "bias": 111.6,
+    "medianAbs": 111.6,
+    "p90Abs": 158.3,
+    "robustSigma": 54.6
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 7.7,
+    "medianAbs": 30.8,
+    "p90Abs": 153.1,
+    "robustSigma": 43.5
+   },
+   "paint": {
+    "bias": -6.0,
+    "medianAbs": 24.1,
+    "p90Abs": 105.6,
+    "robustSigma": 39.6
+   },
+   "tire": {
+    "bias": -2.0,
+    "medianAbs": 15.8,
+    "p90Abs": 42.1,
+    "robustSigma": 23.4
+   },
+   "alloy": {
+    "bias": 38.1,
+    "medianAbs": 42.2,
+    "p90Abs": 76.1,
+    "robustSigma": 27.0
+   },
+   "glass": {
+    "bias": 153.3,
+    "medianAbs": 153.3,
+    "p90Abs": 336.8,
+    "robustSigma": 103.4
+   },
+   "tail": {
+    "bias": 27.4,
+    "medianAbs": 27.4,
+    "p90Abs": 37.4,
+    "robustSigma": 10.1
+   },
+   "grille": {
+    "bias": -29.8,
+    "medianAbs": 31.4,
+    "p90Abs": 38.8,
+    "robustSigma": 12.1
+   },
+   "black": {
+    "bias": 79.8,
+    "medianAbs": 79.9,
+    "p90Abs": 115.5,
+    "robustSigma": 19.3
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -12.5,
+    "medianAbs": 39.0,
+    "p90Abs": 106.2,
+    "robustSigma": 55.3
+   },
+   "paint": {
+    "bias": -29.5,
+    "medianAbs": 36.1,
+    "p90Abs": 79.7,
+    "robustSigma": 44.5
+   },
+   "tire": {
+    "bias": 35.2,
+    "medianAbs": 41.5,
+    "p90Abs": 76.5,
+    "robustSigma": 27.8
+   },
+   "alloy": {
+    "bias": 50.3,
+    "medianAbs": 53.4,
+    "p90Abs": 122.4,
+    "robustSigma": 38.1
+   },
+   "glass": {
+    "bias": 187.7,
+    "medianAbs": 187.7,
+    "p90Abs": 287.1,
+    "robustSigma": 159.7
+   },
+   "tail": {
+    "bias": -29.6,
+    "medianAbs": 29.6,
+    "p90Abs": 54.1,
+    "robustSigma": 13.3
+   },
+   "grille": {
+    "bias": -45.3,
+    "medianAbs": 45.3,
+    "p90Abs": 60.8,
+    "robustSigma": 9.7
+   },
+   "black": {
+    "bias": 20.0,
+    "medianAbs": 20.3,
+    "p90Abs": 28.7,
+    "robustSigma": 6.9
+   }
+  }
+ },
+ "12": {
+  "multi": {
+   "all": {
+    "bias": 1.7,
+    "medianAbs": 25.4,
+    "p90Abs": 79.7,
+    "robustSigma": 37.9
+   },
+   "paint": {
+    "bias": -0.1,
+    "medianAbs": 23.4,
+    "p90Abs": 63.2,
+    "robustSigma": 34.6
+   },
+   "tire": {
+    "bias": -13.6,
+    "medianAbs": 20.1,
+    "p90Abs": 86.8,
+    "robustSigma": 29.3
+   },
+   "alloy": {
+    "bias": -2.0,
+    "medianAbs": 14.4,
+    "p90Abs": 49.5,
+    "robustSigma": 22.1
+   },
+   "glass": {
+    "bias": 59.6,
+    "medianAbs": 59.6,
+    "p90Abs": 109.3,
+    "robustSigma": 35.3
+   },
+   "tail": {
+    "bias": 29.7,
+    "medianAbs": 29.7,
+    "p90Abs": 36.3,
+    "robustSigma": 5.2
+   },
+   "black": {
+    "bias": 16.9,
+    "medianAbs": 17.2,
+    "p90Abs": 29.0,
+    "robustSigma": 6.8
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -7.2,
+    "medianAbs": 19.7,
+    "p90Abs": 64.6,
+    "robustSigma": 26.9
+   },
+   "paint": {
+    "bias": -10.7,
+    "medianAbs": 17.8,
+    "p90Abs": 40.4,
+    "robustSigma": 21.1
+   },
+   "tire": {
+    "bias": -30.1,
+    "medianAbs": 30.1,
+    "p90Abs": 75.6,
+    "robustSigma": 27.2
+   },
+   "alloy": {
+    "bias": -5.0,
+    "medianAbs": 13.5,
+    "p90Abs": 61.5,
+    "robustSigma": 21.6
+   },
+   "glass": {
+    "bias": 20.2,
+    "medianAbs": 20.9,
+    "p90Abs": 119.1,
+    "robustSigma": 23.8
+   },
+   "tail": {
+    "bias": -5.2,
+    "medianAbs": 7.0,
+    "p90Abs": 14.8,
+    "robustSigma": 8.8
+   },
+   "black": {
+    "bias": 20.8,
+    "medianAbs": 21.0,
+    "p90Abs": 27.7,
+    "robustSigma": 3.8
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -26.8,
+    "medianAbs": 42.1,
+    "p90Abs": 100.4,
+    "robustSigma": 43.8
+   },
+   "paint": {
+    "bias": -37.9,
+    "medianAbs": 48.4,
+    "p90Abs": 86.0,
+    "robustSigma": 38.3
+   },
+   "tire": {
+    "bias": -8.8,
+    "medianAbs": 26.2,
+    "p90Abs": 70.1,
+    "robustSigma": 43.3
+   },
+   "alloy": {
+    "bias": 11.3,
+    "medianAbs": 24.3,
+    "p90Abs": 56.3,
+    "robustSigma": 30.4
+   },
+   "glass": {
+    "bias": -18.5,
+    "medianAbs": 39.2,
+    "p90Abs": 264.5,
+    "robustSigma": 32.2
+   },
+   "tail": {
+    "bias": -46.8,
+    "medianAbs": 46.8,
+    "p90Abs": 78.4,
+    "robustSigma": 27.4
+   },
+   "black": {
+    "bias": -35.2,
+    "medianAbs": 35.2,
+    "p90Abs": 47.8,
+    "robustSigma": 14.6
+   }
+  }
+ },
+ "13": {
+  "multi": {
+   "all": {
+    "bias": 10.9,
+    "medianAbs": 22.4,
+    "p90Abs": 76.2,
+    "robustSigma": 31.1
+   },
+   "paint": {
+    "bias": 11.1,
+    "medianAbs": 19.6,
+    "p90Abs": 53.9,
+    "robustSigma": 28.0
+   },
+   "tire": {
+    "bias": 0.5,
+    "medianAbs": 15.3,
+    "p90Abs": 54.5,
+    "robustSigma": 22.6
+   },
+   "alloy": {
+    "bias": 10.0,
+    "medianAbs": 16.8,
+    "p90Abs": 36.9,
+    "robustSigma": 18.2
+   },
+   "glass": {
+    "bias": 61.3,
+    "medianAbs": 62.7,
+    "p90Abs": 125.6,
+    "robustSigma": 46.3
+   },
+   "tail": {
+    "bias": 72.6,
+    "medianAbs": 72.6,
+    "p90Abs": 93.8,
+    "robustSigma": 22.2
+   },
+   "black": {
+    "bias": 29.3,
+    "medianAbs": 29.6,
+    "p90Abs": 36.6,
+    "robustSigma": 8.4
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -5.6,
+    "medianAbs": 17.3,
+    "p90Abs": 68.5,
+    "robustSigma": 28.3
+   },
+   "paint": {
+    "bias": -6.4,
+    "medianAbs": 16.3,
+    "p90Abs": 62.0,
+    "robustSigma": 27.5
+   },
+   "tire": {
+    "bias": -22.3,
+    "medianAbs": 30.1,
+    "p90Abs": 68.5,
+    "robustSigma": 49.2
+   },
+   "alloy": {
+    "bias": 2.2,
+    "medianAbs": 22.3,
+    "p90Abs": 54.9,
+    "robustSigma": 31.9
+   },
+   "glass": {
+    "bias": 5.8,
+    "medianAbs": 10.4,
+    "p90Abs": 60.1,
+    "robustSigma": 10.3
+   },
+   "tail": {
+    "bias": -17.6,
+    "medianAbs": 17.6,
+    "p90Abs": 34.9,
+    "robustSigma": 15.4
+   },
+   "black": {
+    "bias": 6.7,
+    "medianAbs": 9.3,
+    "p90Abs": 16.3,
+    "robustSigma": 9.2
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -14.7,
+    "medianAbs": 28.0,
+    "p90Abs": 80.2,
+    "robustSigma": 35.1
+   },
+   "paint": {
+    "bias": -19.2,
+    "medianAbs": 29.6,
+    "p90Abs": 68.9,
+    "robustSigma": 33.8
+   },
+   "tire": {
+    "bias": -19.3,
+    "medianAbs": 33.4,
+    "p90Abs": 73.3,
+    "robustSigma": 33.5
+   },
+   "alloy": {
+    "bias": -0.5,
+    "medianAbs": 18.6,
+    "p90Abs": 49.6,
+    "robustSigma": 27.7
+   },
+   "glass": {
+    "bias": -6.1,
+    "medianAbs": 11.9,
+    "p90Abs": 71.0,
+    "robustSigma": 17.4
+   },
+   "tail": {
+    "bias": -14.8,
+    "medianAbs": 19.3,
+    "p90Abs": 42.1,
+    "robustSigma": 21.9
+   },
+   "black": {
+    "bias": -10.9,
+    "medianAbs": 10.9,
+    "p90Abs": 40.6,
+    "robustSigma": 17.5
+   }
+  }
+ },
+ "14": {
+  "multi": {
+   "all": {
+    "bias": 18.3,
+    "medianAbs": 25.7,
+    "p90Abs": 71.4,
+    "robustSigma": 32.6
+   },
+   "paint": {
+    "bias": 22.6,
+    "medianAbs": 23.9,
+    "p90Abs": 63.9,
+    "robustSigma": 35.7
+   },
+   "tire": {
+    "bias": 3.4,
+    "medianAbs": 17.3,
+    "p90Abs": 57.3,
+    "robustSigma": 24.1
+   },
+   "alloy": {
+    "bias": 16.0,
+    "medianAbs": 19.0,
+    "p90Abs": 39.2,
+    "robustSigma": 19.1
+   },
+   "glass": {
+    "bias": 47.0,
+    "medianAbs": 47.2,
+    "p90Abs": 97.4,
+    "robustSigma": 28.7
+   },
+   "tail": {
+    "bias": 50.5,
+    "medianAbs": 50.5,
+    "p90Abs": 64.9,
+    "robustSigma": 10.0
+   },
+   "black": {
+    "bias": 24.2,
+    "medianAbs": 24.5,
+    "p90Abs": 41.1,
+    "robustSigma": 14.8
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 2.1,
+    "medianAbs": 29.4,
+    "p90Abs": 68.0,
+    "robustSigma": 42.6
+   },
+   "paint": {
+    "bias": -6.0,
+    "medianAbs": 25.2,
+    "p90Abs": 52.4,
+    "robustSigma": 39.1
+   },
+   "tire": {
+    "bias": -11.0,
+    "medianAbs": 31.5,
+    "p90Abs": 64.2,
+    "robustSigma": 45.5
+   },
+   "alloy": {
+    "bias": 11.4,
+    "medianAbs": 25.9,
+    "p90Abs": 50.9,
+    "robustSigma": 33.4
+   },
+   "glass": {
+    "bias": 53.0,
+    "medianAbs": 53.0,
+    "p90Abs": 71.8,
+    "robustSigma": 14.7
+   },
+   "tail": {
+    "bias": 15.6,
+    "medianAbs": 15.6,
+    "p90Abs": 27.8,
+    "robustSigma": 9.6
+   },
+   "black": {
+    "bias": 53.2,
+    "medianAbs": 53.3,
+    "p90Abs": 64.2,
+    "robustSigma": 11.9
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -7.7,
+    "medianAbs": 27.1,
+    "p90Abs": 82.4,
+    "robustSigma": 39.4
+   },
+   "paint": {
+    "bias": 1.5,
+    "medianAbs": 20.1,
+    "p90Abs": 61.7,
+    "robustSigma": 30.0
+   },
+   "tire": {
+    "bias": -7.0,
+    "medianAbs": 26.9,
+    "p90Abs": 64.0,
+    "robustSigma": 40.0
+   },
+   "alloy": {
+    "bias": 5.5,
+    "medianAbs": 25.9,
+    "p90Abs": 47.6,
+    "robustSigma": 37.2
+   },
+   "glass": {
+    "bias": -38.1,
+    "medianAbs": 38.1,
+    "p90Abs": 71.6,
+    "robustSigma": 22.6
+   },
+   "tail": {
+    "bias": 50.3,
+    "medianAbs": 50.3,
+    "p90Abs": 64.3,
+    "robustSigma": 10.3
+   },
+   "black": {
+    "bias": -40.2,
+    "medianAbs": 40.4,
+    "p90Abs": 74.2,
+    "robustSigma": 22.2
+   }
+  }
+ },
+ "15": {
+  "multi": {
+   "all": {
+    "bias": 4.7,
+    "medianAbs": 20.2,
+    "p90Abs": 59.3,
+    "robustSigma": 29.4
+   },
+   "paint": {
+    "bias": 9.7,
+    "medianAbs": 18.9,
+    "p90Abs": 52.8,
+    "robustSigma": 29.6
+   },
+   "tire": {
+    "bias": -2.3,
+    "medianAbs": 15.2,
+    "p90Abs": 59.4,
+    "robustSigma": 22.8
+   },
+   "alloy": {
+    "bias": 4.9,
+    "medianAbs": 15.0,
+    "p90Abs": 40.5,
+    "robustSigma": 20.7
+   },
+   "glass": {
+    "bias": 23.7,
+    "medianAbs": 28.9,
+    "p90Abs": 55.0,
+    "robustSigma": 22.5
+   },
+   "lamp": {
+    "bias": 74.4,
+    "medianAbs": 74.4,
+    "p90Abs": 95.8,
+    "robustSigma": 19.9
+   },
+   "tail": {},
+   "black": {
+    "bias": 7.7,
+    "medianAbs": 10.1,
+    "p90Abs": 23.9,
+    "robustSigma": 6.7
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -17.3,
+    "medianAbs": 27.0,
+    "p90Abs": 87.2,
+    "robustSigma": 38.1
+   },
+   "paint": {
+    "bias": -7.2,
+    "medianAbs": 27.5,
+    "p90Abs": 93.1,
+    "robustSigma": 42.1
+   },
+   "tire": {
+    "bias": -19.3,
+    "medianAbs": 19.3,
+    "p90Abs": 40.8,
+    "robustSigma": 17.3
+   },
+   "alloy": {
+    "bias": -10.4,
+    "medianAbs": 17.4,
+    "p90Abs": 38.2,
+    "robustSigma": 20.2
+   },
+   "glass": {
+    "bias": -21.7,
+    "medianAbs": 26.6,
+    "p90Abs": 44.5,
+    "robustSigma": 20.3
+   },
+   "lamp": {
+    "bias": -11.2,
+    "medianAbs": 11.2,
+    "p90Abs": 34.2,
+    "robustSigma": 10.1
+   },
+   "tail": {},
+   "black": {
+    "bias": -19.2,
+    "medianAbs": 20.8,
+    "p90Abs": 42.5,
+    "robustSigma": 22.7
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -29.6,
+    "medianAbs": 45.2,
+    "p90Abs": 125.6,
+    "robustSigma": 59.1
+   },
+   "paint": {
+    "bias": -29.4,
+    "medianAbs": 50.8,
+    "p90Abs": 126.7,
+    "robustSigma": 70.3
+   },
+   "tire": {
+    "bias": -34.8,
+    "medianAbs": 41.8,
+    "p90Abs": 69.2,
+    "robustSigma": 39.5
+   },
+   "alloy": {
+    "bias": 6.4,
+    "medianAbs": 19.7,
+    "p90Abs": 53.3,
+    "robustSigma": 28.2
+   },
+   "glass": {
+    "bias": -30.4,
+    "medianAbs": 30.4,
+    "p90Abs": 58.2,
+    "robustSigma": 22.6
+   },
+   "lamp": {
+    "bias": -126.7,
+    "medianAbs": 126.7,
+    "p90Abs": 163.3,
+    "robustSigma": 20.3
+   },
+   "tail": {},
+   "black": {
+    "bias": -22.6,
+    "medianAbs": 24.5,
+    "p90Abs": 66.2,
+    "robustSigma": 22.6
+   }
+  }
+ },
+ "16": {
+  "multi": {
+   "all": {
+    "bias": 18.7,
+    "medianAbs": 25.8,
+    "p90Abs": 120.9,
+    "robustSigma": 36.1
+   },
+   "paint": {
+    "bias": 19.4,
+    "medianAbs": 22.1,
+    "p90Abs": 93.9,
+    "robustSigma": 33.4
+   },
+   "tire": {
+    "bias": 9.5,
+    "medianAbs": 17.4,
+    "p90Abs": 51.0,
+    "robustSigma": 21.0
+   },
+   "alloy": {
+    "bias": 18.9,
+    "medianAbs": 21.9,
+    "p90Abs": 47.3,
+    "robustSigma": 20.6
+   },
+   "glass": {
+    "bias": 274.9,
+    "medianAbs": 274.9,
+    "p90Abs": 1439.8,
+    "robustSigma": 310.9
+   },
+   "lamp": {
+    "bias": 23.5,
+    "medianAbs": 25.6,
+    "p90Abs": 38.4,
+    "robustSigma": 18.5
+   },
+   "grille": {
+    "bias": 51.8,
+    "medianAbs": 54.4,
+    "p90Abs": 89.2,
+    "robustSigma": 26.6
+   },
+   "black": {
+    "bias": -8.9,
+    "medianAbs": 15.6,
+    "p90Abs": 39.9,
+    "robustSigma": 16.3
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 0.5,
+    "medianAbs": 29.4,
+    "p90Abs": 78.8,
+    "robustSigma": 43.5
+   },
+   "paint": {
+    "bias": -8.6,
+    "medianAbs": 24.3,
+    "p90Abs": 58.4,
+    "robustSigma": 35.1
+   },
+   "tire": {
+    "bias": 0.8,
+    "medianAbs": 13.3,
+    "p90Abs": 40.0,
+    "robustSigma": 19.3
+   },
+   "alloy": {
+    "bias": 16.2,
+    "medianAbs": 22.4,
+    "p90Abs": 48.6,
+    "robustSigma": 22.9
+   },
+   "glass": {
+    "bias": 70.6,
+    "medianAbs": 70.6,
+    "p90Abs": 145.1,
+    "robustSigma": 42.2
+   },
+   "lamp": {
+    "bias": -60.9,
+    "medianAbs": 60.9,
+    "p90Abs": 89.1,
+    "robustSigma": 22.2
+   },
+   "grille": {
+    "bias": -27.2,
+    "medianAbs": 27.3,
+    "p90Abs": 59.2,
+    "robustSigma": 20.7
+   },
+   "black": {
+    "bias": 66.5,
+    "medianAbs": 66.6,
+    "p90Abs": 76.8,
+    "robustSigma": 8.4
+   }
+  },
+  "any": {
+   "all": {
+    "bias": 4.3,
+    "medianAbs": 30.5,
+    "p90Abs": 113.3,
+    "robustSigma": 45.7
+   },
+   "paint": {
+    "bias": -9.6,
+    "medianAbs": 26.7,
+    "p90Abs": 81.0,
+    "robustSigma": 35.8
+   },
+   "tire": {
+    "bias": 18.3,
+    "medianAbs": 21.5,
+    "p90Abs": 53.9,
+    "robustSigma": 28.5
+   },
+   "alloy": {
+    "bias": 30.2,
+    "medianAbs": 31.4,
+    "p90Abs": 103.0,
+    "robustSigma": 33.0
+   },
+   "glass": {
+    "bias": 78.1,
+    "medianAbs": 78.2,
+    "p90Abs": 214.3,
+    "robustSigma": 109.0
+   },
+   "lamp": {
+    "bias": -85.5,
+    "medianAbs": 85.5,
+    "p90Abs": 102.2,
+    "robustSigma": 8.2
+   },
+   "grille": {
+    "bias": 47.2,
+    "medianAbs": 51.0,
+    "p90Abs": 97.6,
+    "robustSigma": 35.2
+   },
+   "black": {
+    "bias": 4.9,
+    "medianAbs": 15.0,
+    "p90Abs": 24.8,
+    "robustSigma": 21.8
+   }
+  }
+ },
+ "17": {
+  "multi": {
+   "all": {
+    "bias": 3.8,
+    "medianAbs": 21.0,
+    "p90Abs": 158.1,
+    "robustSigma": 31.3
+   },
+   "paint": {
+    "bias": 2.3,
+    "medianAbs": 15.0,
+    "p90Abs": 66.4,
+    "robustSigma": 22.4
+   },
+   "tire": {
+    "bias": -14.7,
+    "medianAbs": 22.2,
+    "p90Abs": 61.3,
+    "robustSigma": 33.0
+   },
+   "alloy": {
+    "bias": 4.5,
+    "medianAbs": 22.3,
+    "p90Abs": 70.1,
+    "robustSigma": 32.8
+   },
+   "glass": {
+    "bias": 257.1,
+    "medianAbs": 257.1,
+    "p90Abs": 1084.0,
+    "robustSigma": 279.5
+   },
+   "lamp": {
+    "bias": 8.2,
+    "medianAbs": 14.7,
+    "p90Abs": 27.5,
+    "robustSigma": 19.6
+   },
+   "grille": {
+    "bias": -16.5,
+    "medianAbs": 19.9,
+    "p90Abs": 313.6,
+    "robustSigma": 30.9
+   },
+   "black": {
+    "bias": 39.5,
+    "medianAbs": 46.5,
+    "p90Abs": 73.0,
+    "robustSigma": 26.3
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 50.8,
+    "medianAbs": 56.3,
+    "p90Abs": 203.9,
+    "robustSigma": 48.9
+   },
+   "paint": {
+    "bias": 50.7,
+    "medianAbs": 53.1,
+    "p90Abs": 95.8,
+    "robustSigma": 40.6
+   },
+   "tire": {
+    "bias": 41.1,
+    "medianAbs": 41.6,
+    "p90Abs": 64.0,
+    "robustSigma": 20.5
+   },
+   "alloy": {
+    "bias": 52.5,
+    "medianAbs": 53.0,
+    "p90Abs": 105.3,
+    "robustSigma": 28.1
+   },
+   "glass": {
+    "bias": 234.9,
+    "medianAbs": 234.9,
+    "p90Abs": 321.7,
+    "robustSigma": 101.3
+   },
+   "lamp": {
+    "bias": 7.9,
+    "medianAbs": 14.7,
+    "p90Abs": 34.4,
+    "robustSigma": 22.9
+   },
+   "grille": {
+    "bias": 29.4,
+    "medianAbs": 43.3,
+    "p90Abs": 261.1,
+    "robustSigma": 25.8
+   },
+   "black": {
+    "bias": 99.8,
+    "medianAbs": 104.8,
+    "p90Abs": 144.8,
+    "robustSigma": 56.3
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -38.7,
+    "medianAbs": 69.9,
+    "p90Abs": 198.7,
+    "robustSigma": 79.3
+   },
+   "paint": {
+    "bias": -64.2,
+    "medianAbs": 76.8,
+    "p90Abs": 143.0,
+    "robustSigma": 55.2
+   },
+   "tire": {
+    "bias": -10.9,
+    "medianAbs": 18.5,
+    "p90Abs": 54.8,
+    "robustSigma": 24.6
+   },
+   "alloy": {
+    "bias": 9.6,
+    "medianAbs": 34.7,
+    "p90Abs": 127.7,
+    "robustSigma": 54.4
+   },
+   "glass": {
+    "bias": 187.1,
+    "medianAbs": 187.1,
+    "p90Abs": 294.2,
+    "robustSigma": 146.3
+   },
+   "lamp": {
+    "bias": -77.7,
+    "medianAbs": 77.7,
+    "p90Abs": 96.2,
+    "robustSigma": 14.7
+   },
+   "grille": {
+    "bias": 26.0,
+    "medianAbs": 47.3,
+    "p90Abs": 275.7,
+    "robustSigma": 38.3
+   },
+   "black": {
+    "bias": -71.4,
+    "medianAbs": 71.4,
+    "p90Abs": 152.6,
+    "robustSigma": 53.8
+   }
+  }
+ },
+ "18": {
+  "multi": {
+   "all": {
+    "bias": 20.1,
+    "medianAbs": 30.1,
+    "p90Abs": 237.7,
+    "robustSigma": 34.1
+   },
+   "paint": {
+    "bias": 22.5,
+    "medianAbs": 25.2,
+    "p90Abs": 149.6,
+    "robustSigma": 27.3
+   },
+   "tire": {
+    "bias": -5.5,
+    "medianAbs": 26.3,
+    "p90Abs": 68.9,
+    "robustSigma": 37.2
+   },
+   "alloy": {
+    "bias": 19.0,
+    "medianAbs": 31.4,
+    "p90Abs": 121.6,
+    "robustSigma": 25.9
+   },
+   "glass": {
+    "bias": 320.5,
+    "medianAbs": 327.5,
+    "p90Abs": 1228.4,
+    "robustSigma": 314.6
+   },
+   "lamp": {
+    "bias": 20.6,
+    "medianAbs": 21.4,
+    "p90Abs": 43.2,
+    "robustSigma": 14.3
+   },
+   "grille": {
+    "bias": 4.5,
+    "medianAbs": 27.9,
+    "p90Abs": 234.4,
+    "robustSigma": 34.8
+   },
+   "black": {
+    "bias": -7.2,
+    "medianAbs": 39.5,
+    "p90Abs": 153.0,
+    "robustSigma": 61.9
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 18.5,
+    "medianAbs": 36.8,
+    "p90Abs": 158.5,
+    "robustSigma": 45.8
+   },
+   "paint": {
+    "bias": 17.3,
+    "medianAbs": 25.0,
+    "p90Abs": 111.0,
+    "robustSigma": 30.2
+   },
+   "tire": {
+    "bias": 33.2,
+    "medianAbs": 36.7,
+    "p90Abs": 359.3,
+    "robustSigma": 14.3
+   },
+   "alloy": {
+    "bias": 24.5,
+    "medianAbs": 45.5,
+    "p90Abs": 83.8,
+    "robustSigma": 40.8
+   },
+   "glass": {
+    "bias": 123.7,
+    "medianAbs": 125.4,
+    "p90Abs": 188.2,
+    "robustSigma": 64.9
+   },
+   "lamp": {
+    "bias": -14.6,
+    "medianAbs": 14.6,
+    "p90Abs": 26.8,
+    "robustSigma": 10.7
+   },
+   "grille": {
+    "bias": 44.4,
+    "medianAbs": 80.4,
+    "p90Abs": 181.0,
+    "robustSigma": 55.6
+   },
+   "black": {
+    "bias": -7.5,
+    "medianAbs": 36.7,
+    "p90Abs": 239.7,
+    "robustSigma": 50.9
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -28.5,
+    "medianAbs": 62.3,
+    "p90Abs": 175.6,
+    "robustSigma": 91.0
+   },
+   "paint": {
+    "bias": -52.4,
+    "medianAbs": 66.9,
+    "p90Abs": 169.7,
+    "robustSigma": 81.9
+   },
+   "tire": {
+    "bias": -6.4,
+    "medianAbs": 19.2,
+    "p90Abs": 255.7,
+    "robustSigma": 30.8
+   },
+   "alloy": {
+    "bias": -19.3,
+    "medianAbs": 28.1,
+    "p90Abs": 142.7,
+    "robustSigma": 34.0
+   },
+   "glass": {
+    "bias": 57.3,
+    "medianAbs": 65.3,
+    "p90Abs": 128.8,
+    "robustSigma": 51.8
+   },
+   "lamp": {
+    "bias": -92.4,
+    "medianAbs": 92.4,
+    "p90Abs": 123.8,
+    "robustSigma": 23.6
+   },
+   "grille": {
+    "bias": 6.6,
+    "medianAbs": 52.3,
+    "p90Abs": 215.9,
+    "robustSigma": 68.3
+   },
+   "black": {
+    "bias": -11.8,
+    "medianAbs": 23.6,
+    "p90Abs": 113.6,
+    "robustSigma": 33.9
+   }
+  }
+ },
+ "19": {
+  "multi": {
+   "all": {
+    "bias": 12.7,
+    "medianAbs": 26.7,
+    "p90Abs": 311.8,
+    "robustSigma": 34.0
+   },
+   "paint": {
+    "bias": 13.9,
+    "medianAbs": 18.6,
+    "p90Abs": 171.1,
+    "robustSigma": 25.0
+   },
+   "tire": {
+    "bias": -43.9,
+    "medianAbs": 43.9,
+    "p90Abs": 99.0,
+    "robustSigma": 23.4
+   },
+   "alloy": {
+    "bias": 24.1,
+    "medianAbs": 24.2,
+    "p90Abs": 42.3,
+    "robustSigma": 13.3
+   },
+   "glass": {
+    "bias": 337.7,
+    "medianAbs": 337.7,
+    "p90Abs": 529.8,
+    "robustSigma": 191.1
+   },
+   "lamp": {
+    "bias": 8.7,
+    "medianAbs": 14.8,
+    "p90Abs": 38.0,
+    "robustSigma": 22.2
+   },
+   "grille": {
+    "bias": -172.3,
+    "medianAbs": 172.3,
+    "p90Abs": 214.7,
+    "robustSigma": 54.7
+   },
+   "black": {
+    "bias": -8.5,
+    "medianAbs": 9.9,
+    "p90Abs": 31.2,
+    "robustSigma": 8.9
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 4.8,
+    "medianAbs": 23.2,
+    "p90Abs": 94.8,
+    "robustSigma": 33.4
+   },
+   "paint": {
+    "bias": 7.1,
+    "medianAbs": 15.3,
+    "p90Abs": 66.2,
+    "robustSigma": 21.1
+   },
+   "tire": {
+    "bias": 5.6,
+    "medianAbs": 33.2,
+    "p90Abs": 54.0,
+    "robustSigma": 49.3
+   },
+   "alloy": {
+    "bias": 22.9,
+    "medianAbs": 22.9,
+    "p90Abs": 35.0,
+    "robustSigma": 7.8
+   },
+   "glass": {
+    "bias": 31.7,
+    "medianAbs": 33.4,
+    "p90Abs": 82.7,
+    "robustSigma": 41.3
+   },
+   "lamp": {
+    "bias": -31.7,
+    "medianAbs": 31.7,
+    "p90Abs": 48.5,
+    "robustSigma": 16.9
+   },
+   "grille": {
+    "bias": -114.8,
+    "medianAbs": 114.8,
+    "p90Abs": 167.1,
+    "robustSigma": 62.3
+   },
+   "black": {
+    "bias": 18.7,
+    "medianAbs": 18.7,
+    "p90Abs": 41.2,
+    "robustSigma": 29.5
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -32.7,
+    "medianAbs": 67.0,
+    "p90Abs": 175.6,
+    "robustSigma": 112.2
+   },
+   "paint": {
+    "bias": -41.3,
+    "medianAbs": 55.2,
+    "p90Abs": 144.4,
+    "robustSigma": 75.3
+   },
+   "tire": {
+    "bias": -111.7,
+    "medianAbs": 111.7,
+    "p90Abs": 210.5,
+    "robustSigma": 75.6
+   },
+   "alloy": {
+    "bias": -32.5,
+    "medianAbs": 32.5,
+    "p90Abs": 49.8,
+    "robustSigma": 11.9
+   },
+   "glass": {
+    "bias": 110.5,
+    "medianAbs": 110.5,
+    "p90Abs": 198.5,
+    "robustSigma": 73.2
+   },
+   "lamp": {
+    "bias": -131.5,
+    "medianAbs": 131.5,
+    "p90Abs": 148.8,
+    "robustSigma": 12.9
+   },
+   "grille": {
+    "bias": -176.0,
+    "medianAbs": 176.0,
+    "p90Abs": 200.8,
+    "robustSigma": 36.9
+   },
+   "black": {
+    "bias": -32.7,
+    "medianAbs": 35.7,
+    "p90Abs": 42.8,
+    "robustSigma": 14.2
+   }
+  }
+ },
+ "20": {
+  "multi": {
+   "all": {
+    "bias": 3.4,
+    "medianAbs": 28.2,
+    "p90Abs": 336.7,
+    "robustSigma": 42.0
+   },
+   "paint": {
+    "bias": 7.0,
+    "medianAbs": 25.3,
+    "p90Abs": 2500.1,
+    "robustSigma": 37.6
+   },
+   "tire": {
+    "bias": 2.3,
+    "medianAbs": 20.5,
+    "p90Abs": 54.0,
+    "robustSigma": 28.8
+   },
+   "alloy": {
+    "bias": -3.9,
+    "medianAbs": 19.0,
+    "p90Abs": 2481.1,
+    "robustSigma": 30.3
+   },
+   "glass": {
+    "bias": 134.2,
+    "medianAbs": 141.0,
+    "p90Abs": 272.6,
+    "robustSigma": 93.0
+   },
+   "lamp": {
+    "bias": -21.3,
+    "medianAbs": 21.3,
+    "p90Abs": 2716.8,
+    "robustSigma": 19.1
+   },
+   "grille": {
+    "bias": -8.9,
+    "medianAbs": 23.6,
+    "p90Abs": 246.2,
+    "robustSigma": 47.0
+   },
+   "black": {
+    "bias": -66.4,
+    "medianAbs": 67.3,
+    "p90Abs": 2506.8,
+    "robustSigma": 100.7
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 8.4,
+    "medianAbs": 50.3,
+    "p90Abs": 157.5,
+    "robustSigma": 74.9
+   },
+   "paint": {
+    "bias": 1.9,
+    "medianAbs": 35.2,
+    "p90Abs": 131.1,
+    "robustSigma": 52.3
+   },
+   "tire": {
+    "bias": -48.5,
+    "medianAbs": 48.7,
+    "p90Abs": 78.6,
+    "robustSigma": 14.1
+   },
+   "alloy": {
+    "bias": 9.8,
+    "medianAbs": 65.8,
+    "p90Abs": 95.2,
+    "robustSigma": 94.9
+   },
+   "glass": {
+    "bias": 145.3,
+    "medianAbs": 145.3,
+    "p90Abs": 224.5,
+    "robustSigma": 64.3
+   },
+   "lamp": {
+    "bias": -38.0,
+    "medianAbs": 40.1,
+    "p90Abs": 54.6,
+    "robustSigma": 8.1
+   },
+   "grille": {
+    "bias": 57.3,
+    "medianAbs": 96.7,
+    "p90Abs": 157.3,
+    "robustSigma": 71.5
+   },
+   "black": {
+    "bias": 59.5,
+    "medianAbs": 70.8,
+    "p90Abs": 112.1,
+    "robustSigma": 44.7
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -16.2,
+    "medianAbs": 88.9,
+    "p90Abs": 218.4,
+    "robustSigma": 130.4
+   },
+   "paint": {
+    "bias": -57.5,
+    "medianAbs": 92.7,
+    "p90Abs": 176.9,
+    "robustSigma": 111.6
+   },
+   "tire": {
+    "bias": -54.2,
+    "medianAbs": 58.6,
+    "p90Abs": 92.8,
+    "robustSigma": 27.0
+   },
+   "alloy": {
+    "bias": -8.2,
+    "medianAbs": 54.0,
+    "p90Abs": 107.7,
+    "robustSigma": 84.4
+   },
+   "glass": {
+    "bias": 245.8,
+    "medianAbs": 245.8,
+    "p90Abs": 369.0,
+    "robustSigma": 156.5
+   },
+   "lamp": {
+    "bias": -101.9,
+    "medianAbs": 102.9,
+    "p90Abs": 138.6,
+    "robustSigma": 42.2
+   },
+   "grille": {
+    "bias": 34.5,
+    "medianAbs": 90.8,
+    "p90Abs": 188.3,
+    "robustSigma": 85.5
+   },
+   "black": {
+    "bias": 53.5,
+    "medianAbs": 82.0,
+    "p90Abs": 200.8,
+    "robustSigma": 57.6
+   }
+  }
+ },
+ "21": {
+  "multi": {
+   "all": {
+    "bias": 39.0,
+    "medianAbs": 56.0,
+    "p90Abs": 636.0,
+    "robustSigma": 64.4
+   },
+   "paint": {
+    "bias": 47.7,
+    "medianAbs": 54.8,
+    "p90Abs": 383.6,
+    "robustSigma": 49.5
+   },
+   "tire": {
+    "bias": 81.4,
+    "medianAbs": 81.4,
+    "p90Abs": 150.2,
+    "robustSigma": 24.4
+   },
+   "alloy": {
+    "bias": 33.4,
+    "medianAbs": 39.8,
+    "p90Abs": 131.2,
+    "robustSigma": 45.0
+   },
+   "glass": {
+    "bias": 604.3,
+    "medianAbs": 604.3,
+    "p90Abs": 919.9,
+    "robustSigma": 212.5
+   },
+   "lamp": {
+    "bias": 22.1,
+    "medianAbs": 30.2,
+    "p90Abs": 2587.5,
+    "robustSigma": 24.6
+   },
+   "grille": {
+    "bias": -15.7,
+    "medianAbs": 19.1,
+    "p90Abs": 252.1,
+    "robustSigma": 45.6
+   },
+   "black": {
+    "bias": -27.6,
+    "medianAbs": 40.7,
+    "p90Abs": 205.9,
+    "robustSigma": 36.4
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": 17.4,
+    "medianAbs": 35.9,
+    "p90Abs": 147.5,
+    "robustSigma": 46.6
+   },
+   "paint": {
+    "bias": 18.6,
+    "medianAbs": 27.3,
+    "p90Abs": 125.7,
+    "robustSigma": 35.4
+   },
+   "tire": {
+    "bias": 1.7,
+    "medianAbs": 11.2,
+    "p90Abs": 49.0,
+    "robustSigma": 16.2
+   },
+   "alloy": {
+    "bias": 31.9,
+    "medianAbs": 54.4,
+    "p90Abs": 129.0,
+    "robustSigma": 39.1
+   },
+   "glass": {
+    "bias": 100.2,
+    "medianAbs": 102.6,
+    "p90Abs": 172.6,
+    "robustSigma": 74.5
+   },
+   "lamp": {
+    "bias": 2.9,
+    "medianAbs": 7.9,
+    "p90Abs": 17.1,
+    "robustSigma": 11.1
+   },
+   "grille": {
+    "bias": 62.1,
+    "medianAbs": 93.1,
+    "p90Abs": 157.7,
+    "robustSigma": 53.1
+   },
+   "black": {
+    "bias": 26.8,
+    "medianAbs": 39.0,
+    "p90Abs": 82.2,
+    "robustSigma": 50.0
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -36.9,
+    "medianAbs": 68.8,
+    "p90Abs": 206.3,
+    "robustSigma": 96.8
+   },
+   "paint": {
+    "bias": -61.7,
+    "medianAbs": 74.2,
+    "p90Abs": 213.2,
+    "robustSigma": 91.7
+   },
+   "tire": {
+    "bias": -53.5,
+    "medianAbs": 53.8,
+    "p90Abs": 131.9,
+    "robustSigma": 36.4
+   },
+   "alloy": {
+    "bias": -7.1,
+    "medianAbs": 26.3,
+    "p90Abs": 192.0,
+    "robustSigma": 47.1
+   },
+   "glass": {
+    "bias": 82.5,
+    "medianAbs": 98.2,
+    "p90Abs": 191.7,
+    "robustSigma": 101.0
+   },
+   "lamp": {
+    "bias": -105.6,
+    "medianAbs": 105.6,
+    "p90Abs": 120.1,
+    "robustSigma": 15.2
+   },
+   "grille": {
+    "bias": 10.5,
+    "medianAbs": 59.2,
+    "p90Abs": 210.9,
+    "robustSigma": 73.2
+   },
+   "black": {
+    "bias": 14.4,
+    "medianAbs": 34.9,
+    "p90Abs": 185.3,
+    "robustSigma": 42.6
+   }
+  }
+ },
+ "22": {
+  "multi": {
+   "all": {
+    "bias": 33.5,
+    "medianAbs": 36.7,
+    "p90Abs": 211.3,
+    "robustSigma": 44.2
+   },
+   "paint": {
+    "bias": 29.3,
+    "medianAbs": 32.0,
+    "p90Abs": 134.1,
+    "robustSigma": 37.5
+   },
+   "tire": {
+    "bias": 41.0,
+    "medianAbs": 41.0,
+    "p90Abs": 87.8,
+    "robustSigma": 26.1
+   },
+   "alloy": {
+    "bias": 25.3,
+    "medianAbs": 36.1,
+    "p90Abs": 286.7,
+    "robustSigma": 51.3
+   },
+   "glass": {
+    "bias": 207.7,
+    "medianAbs": 207.7,
+    "p90Abs": 292.2,
+    "robustSigma": 59.3
+   },
+   "lamp": {
+    "bias": 4.0,
+    "medianAbs": 7.4,
+    "p90Abs": 21.3,
+    "robustSigma": 11.0
+   },
+   "tail": {
+    "bias": 25.5,
+    "medianAbs": 25.5,
+    "p90Abs": 35.3,
+    "robustSigma": 7.8
+   },
+   "grille": {
+    "bias": 24.6,
+    "medianAbs": 24.6,
+    "p90Abs": 34.2,
+    "robustSigma": 3.7
+   },
+   "black": {
+    "bias": 272.5,
+    "medianAbs": 272.5,
+    "p90Abs": 278.9,
+    "robustSigma": 6.2
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -3.1,
+    "medianAbs": 36.1,
+    "p90Abs": 314.6,
+    "robustSigma": 52.6
+   },
+   "paint": {
+    "bias": -15.8,
+    "medianAbs": 28.9,
+    "p90Abs": 84.5,
+    "robustSigma": 37.6
+   },
+   "tire": {
+    "bias": 33.2,
+    "medianAbs": 38.9,
+    "p90Abs": 66.1,
+    "robustSigma": 31.9
+   },
+   "alloy": {
+    "bias": -8.2,
+    "medianAbs": 30.1,
+    "p90Abs": 127.7,
+    "robustSigma": 42.3
+   },
+   "glass": {
+    "bias": 375.6,
+    "medianAbs": 375.6,
+    "p90Abs": 429.5,
+    "robustSigma": 49.7
+   },
+   "lamp": {
+    "bias": 30.2,
+    "medianAbs": 30.2,
+    "p90Abs": 38.9,
+    "robustSigma": 5.6
+   },
+   "tail": {
+    "bias": 41.4,
+    "medianAbs": 41.4,
+    "p90Abs": 53.7,
+    "robustSigma": 9.9
+   },
+   "grille": {
+    "bias": -18.9,
+    "medianAbs": 19.7,
+    "p90Abs": 22.0,
+    "robustSigma": 4.3
+   },
+   "black": {
+    "bias": 359.4,
+    "medianAbs": 359.4,
+    "p90Abs": 365.4,
+    "robustSigma": 5.7
+   }
+  },
+  "any": {
+   "all": {
+    "bias": 13.1,
+    "medianAbs": 35.3,
+    "p90Abs": 135.7,
+    "robustSigma": 58.3
+   },
+   "paint": {
+    "bias": 3.2,
+    "medianAbs": 32.0,
+    "p90Abs": 78.4,
+    "robustSigma": 48.6
+   },
+   "tire": {
+    "bias": 53.3,
+    "medianAbs": 59.1,
+    "p90Abs": 95.5,
+    "robustSigma": 31.3
+   },
+   "alloy": {
+    "bias": -5.8,
+    "medianAbs": 29.7,
+    "p90Abs": 121.3,
+    "robustSigma": 42.6
+   },
+   "glass": {
+    "bias": 166.2,
+    "medianAbs": 166.2,
+    "p90Abs": 213.1,
+    "robustSigma": 39.2
+   },
+   "lamp": {
+    "bias": -8.2,
+    "medianAbs": 10.7,
+    "p90Abs": 23.6,
+    "robustSigma": 13.6
+   },
+   "tail": {
+    "bias": -11.0,
+    "medianAbs": 15.2,
+    "p90Abs": 33.8,
+    "robustSigma": 19.8
+   },
+   "grille": {
+    "bias": -22.1,
+    "medianAbs": 22.1,
+    "p90Abs": 34.2,
+    "robustSigma": 6.5
+   },
+   "black": {
+    "bias": 150.2,
+    "medianAbs": 150.2,
+    "p90Abs": 154.6,
+    "robustSigma": 4.8
+   }
+  }
+ },
+ "23": {
+  "multi": {
+   "all": {
+    "bias": 24.3,
+    "medianAbs": 38.1,
+    "p90Abs": 95.5,
+    "robustSigma": 42.5
+   },
+   "paint": {
+    "bias": 27.8,
+    "medianAbs": 36.0,
+    "p90Abs": 76.7,
+    "robustSigma": 39.7
+   },
+   "tire": {
+    "bias": 39.4,
+    "medianAbs": 45.6,
+    "p90Abs": 94.4,
+    "robustSigma": 52.2
+   },
+   "alloy": {
+    "bias": -10.3,
+    "medianAbs": 43.5,
+    "p90Abs": 122.2,
+    "robustSigma": 63.8
+   },
+   "glass": {
+    "bias": 19.1,
+    "medianAbs": 72.2,
+    "p90Abs": 197.2,
+    "robustSigma": 106.0
+   },
+   "lamp": {
+    "bias": 15.1,
+    "medianAbs": 15.7,
+    "p90Abs": 23.2,
+    "robustSigma": 6.1
+   },
+   "tail": {
+    "bias": 35.4,
+    "medianAbs": 35.8,
+    "p90Abs": 42.6,
+    "robustSigma": 5.1
+   },
+   "grille": {
+    "bias": 23.2,
+    "medianAbs": 25.0,
+    "p90Abs": 33.0,
+    "robustSigma": 8.9
+   },
+   "black": {
+    "bias": -54.5,
+    "medianAbs": 54.5,
+    "p90Abs": 62.8,
+    "robustSigma": 6.9
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -2.6,
+    "medianAbs": 20.9,
+    "p90Abs": 129.9,
+    "robustSigma": 31.3
+   },
+   "paint": {
+    "bias": -6.4,
+    "medianAbs": 16.5,
+    "p90Abs": 66.2,
+    "robustSigma": 23.9
+   },
+   "tire": {
+    "bias": -32.2,
+    "medianAbs": 32.2,
+    "p90Abs": 75.1,
+    "robustSigma": 30.2
+   },
+   "alloy": {
+    "bias": -49.9,
+    "medianAbs": 56.3,
+    "p90Abs": 148.0,
+    "robustSigma": 92.0
+   },
+   "glass": {
+    "bias": 175.6,
+    "medianAbs": 175.6,
+    "p90Abs": 232.2,
+    "robustSigma": 51.8
+   },
+   "lamp": {
+    "bias": 23.8,
+    "medianAbs": 23.8,
+    "p90Abs": 25.6,
+    "robustSigma": 2.4
+   },
+   "tail": {
+    "bias": 18.3,
+    "medianAbs": 18.3,
+    "p90Abs": 27.7,
+    "robustSigma": 7.0
+   },
+   "grille": {
+    "bias": 11.2,
+    "medianAbs": 11.3,
+    "p90Abs": 14.1,
+    "robustSigma": 3.6
+   },
+   "black": {
+    "bias": 120.2,
+    "medianAbs": 120.2,
+    "p90Abs": 122.9,
+    "robustSigma": 3.6
+   }
+  },
+  "any": {
+   "all": {
+    "bias": 19.9,
+    "medianAbs": 38.7,
+    "p90Abs": 123.9,
+    "robustSigma": 46.4
+   },
+   "paint": {
+    "bias": 22.5,
+    "medianAbs": 37.5,
+    "p90Abs": 112.2,
+    "robustSigma": 38.6
+   },
+   "tire": {
+    "bias": -6.8,
+    "medianAbs": 40.1,
+    "p90Abs": 96.1,
+    "robustSigma": 63.4
+   },
+   "alloy": {
+    "bias": -27.3,
+    "medianAbs": 51.9,
+    "p90Abs": 145.1,
+    "robustSigma": 76.0
+   },
+   "glass": {
+    "bias": 75.5,
+    "medianAbs": 81.8,
+    "p90Abs": 153.9,
+    "robustSigma": 70.6
+   },
+   "lamp": {
+    "bias": 4.3,
+    "medianAbs": 4.6,
+    "p90Abs": 13.7,
+    "robustSigma": 5.7
+   },
+   "tail": {
+    "bias": -10.0,
+    "medianAbs": 12.4,
+    "p90Abs": 21.4,
+    "robustSigma": 9.9
+   },
+   "grille": {
+    "bias": 22.2,
+    "medianAbs": 22.3,
+    "p90Abs": 27.3,
+    "robustSigma": 1.1
+   },
+   "black": {
+    "bias": 58.2,
+    "medianAbs": 58.2,
+    "p90Abs": 66.7,
+    "robustSigma": 11.3
+   }
+  }
+ },
+ "24": {
+  "multi": {
+   "all": {
+    "bias": -2.6,
+    "medianAbs": 24.3,
+    "p90Abs": 231.3,
+    "robustSigma": 35.9
+   },
+   "paint": {
+    "bias": -1.9,
+    "medianAbs": 17.1,
+    "p90Abs": 120.7,
+    "robustSigma": 24.8
+   },
+   "tire": {
+    "bias": 16.8,
+    "medianAbs": 26.3,
+    "p90Abs": 188.0,
+    "robustSigma": 22.8
+   },
+   "alloy": {
+    "bias": -0.3,
+    "medianAbs": 20.2,
+    "p90Abs": 106.2,
+    "robustSigma": 30.2
+   },
+   "glass": {
+    "bias": 263.3,
+    "medianAbs": 273.2,
+    "p90Abs": 885.5,
+    "robustSigma": 338.6
+   },
+   "lamp": {
+    "bias": -10.9,
+    "medianAbs": 13.0,
+    "p90Abs": 29.1,
+    "robustSigma": 11.5
+   },
+   "grille": {
+    "bias": -12.4,
+    "medianAbs": 23.0,
+    "p90Abs": 238.5,
+    "robustSigma": 50.9
+   },
+   "black": {
+    "bias": -42.9,
+    "medianAbs": 42.9,
+    "p90Abs": 225.4,
+    "robustSigma": 56.1
+   }
+  },
+  "pro": {
+   "all": {
+    "bias": -8.8,
+    "medianAbs": 34.0,
+    "p90Abs": 143.7,
+    "robustSigma": 48.7
+   },
+   "paint": {
+    "bias": -13.1,
+    "medianAbs": 26.2,
+    "p90Abs": 75.4,
+    "robustSigma": 32.1
+   },
+   "tire": {
+    "bias": -35.5,
+    "medianAbs": 36.2,
+    "p90Abs": 473.2,
+    "robustSigma": 17.7
+   },
+   "alloy": {
+    "bias": -8.7,
+    "medianAbs": 21.2,
+    "p90Abs": 114.2,
+    "robustSigma": 39.7
+   },
+   "glass": {
+    "bias": 109.4,
+    "medianAbs": 111.4,
+    "p90Abs": 149.8,
+    "robustSigma": 48.1
+   },
+   "lamp": {
+    "bias": -54.8,
+    "medianAbs": 54.8,
+    "p90Abs": 68.4,
+    "robustSigma": 14.3
+   },
+   "grille": {
+    "bias": 4.7,
+    "medianAbs": 62.3,
+    "p90Abs": 209.2,
+    "robustSigma": 86.4
+   },
+   "black": {
+    "bias": -12.2,
+    "medianAbs": 23.5,
+    "p90Abs": 242.8,
+    "robustSigma": 38.6
+   }
+  },
+  "any": {
+   "all": {
+    "bias": -29.1,
+    "medianAbs": 63.4,
+    "p90Abs": 157.5,
+    "robustSigma": 92.0
+   },
+   "paint": {
+    "bias": -42.1,
+    "medianAbs": 63.8,
+    "p90Abs": 143.2,
+    "robustSigma": 79.3
+   },
+   "tire": {
+    "bias": 0.8,
+    "medianAbs": 16.5,
+    "p90Abs": 51.7,
+    "robustSigma": 24.8
+   },
+   "alloy": {
+    "bias": -24.9,
+    "medianAbs": 27.3,
+    "p90Abs": 72.3,
+    "robustSigma": 24.7
+   },
+   "glass": {
+    "bias": 73.2,
+    "medianAbs": 79.6,
+    "p90Abs": 120.8,
+    "robustSigma": 54.7
+   },
+   "lamp": {
+    "bias": -138.9,
+    "medianAbs": 138.9,
+    "p90Abs": 160.4,
+    "robustSigma": 31.3
+   },
+   "grille": {
+    "bias": -27.9,
+    "medianAbs": 48.3,
+    "p90Abs": 220.8,
+    "robustSigma": 109.1
+   },
+   "black": {
+    "bias": -54.4,
+    "medianAbs": 55.9,
+    "p90Abs": 310.9,
+    "robustSigma": 81.0
+   }
+  }
+ }
+}
