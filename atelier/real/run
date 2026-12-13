@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")/../.."
+export OPENBLAS_NUM_THREADS=1
+export PYTHONPATH="atelier/real${PYTHONPATH:+:$PYTHONPATH}"
+mkdir -p atelier/real/work atelier/real/model
+python_bin="${PYTHON:-.venv/bin/python}"
+if [[ ! -x "$python_bin" && -z "${PYTHON:-}" ]]; then python_bin=python3; fi
+exec "$python_bin" -u atelier/real/"$1".py "${@:2}"

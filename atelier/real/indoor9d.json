@@ -1,0 +1,39 @@
+{
+  "warehouse": {
+    "BackRow": 0.80991,
+    "Bounce": 3.34157,
+    "DaySky": 3.57569,
+    "Daylight": 1.39622,
+    "FarDoor": 0.57879,
+    "FrontRow": 0.40761,
+    "Glass": 1.11384,
+    "HighBay": 1.33403,
+    "Roof": 0.67284,
+    "SideWindows": 2.69728,
+    "Tube": 0.75422,
+    "balance": [
+      0.99489,
+      1.01658,
+      0.96562
+    ]
+  },
+  "museum": {
+    "AisleLight": 2.92014,
+    "Clerestory": 0.98155,
+    "CoolLight": 1.35668,
+    "East": 1.01352,
+    "Fixture": 0.31501,
+    "Northern": 1.66396,
+    "PipeLight": 3.45143,
+    "SideLight": 1.60634,
+    "Street": 2.52052,
+    "Vault": 0.51798,
+    "West": 0.95215,
+    "Window": 2.15693,
+    "balance": [
+      0.95726,
+      1.00878,
+      1.0226
+    ]
+  }
+}

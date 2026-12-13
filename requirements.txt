@@ -1,0 +1,12 @@
+# Tested with CPython 3.11. Run from the repository root.
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.10.8
+shapely==2.2.0
+triangle==20250106
+mapbox-earcut==2.1.0
+opencv-python-headless==4.11.0.86
+Pillow==13.0.0
+trimesh==5.2.5
+threadpoolctl==3.8.0
+embreex==4.4.0.post1

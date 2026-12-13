@@ -1,0 +1,37 @@
+# Generated files and local environments
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env*
+*.log
+node_modules/
+studio/cache/
+studio/tests/
+atelier/real/work/
+atelier/real/model/
+atelier/real/incoming/
+atelier/depth/*/
+*.so
+*.pkl
+*.bak
+*.blend[0-9]*
+/build/
+/dist/
+/out/
+/SRT8.glb
+/Chrysler-300C.html
+/Chrysler-300C-SRT8.*
+/Depth*
+/Comparisons.html
+# Original research photos, external assets and comparison sheets stay local
+/refs/
+/rebuild/
+/private/
+/compare/round*/
+/compare/*-*.json
+/atelier/real/env/greenwich_park_03.hdr

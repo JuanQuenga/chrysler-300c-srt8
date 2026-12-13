@@ -1,0 +1,192 @@
+"""Outline samples from a separate first-generation OEM emblem and the installed shield.
+Fitting only. No pixels are used for text or for any material.
+"""
+
+from forge import *
+from emblem import emboss
+from sheet import Polygon, splitline
+
+
+def inlay(m, frame):
+    # Measured on the small silver original part in refs/stock/details/hemiparts/2.
+    # x,y are in a local crop. Project it onto the installed 63 x 42 mm lozenge.
+    def local(values):
+        x, y = np.asarray(values).reshape((-1, 2)).T
+        v = (y - 84.0) / 290.0
+        u = (x - 385.1 - v * 4.5) / (437.0 + 23.0 * v)
+        return uv(u * 63.4, -7.6 - 42.5 * v * (1.046 - 0.046 * v))
+
+    H = [
+        214,
+        132,
+        241,
+        132,
+        241,
+        148,
+        273,
+        148,
+        273,
+        132,
+        299,
+        132,
+        299,
+        173,
+        273,
+        173,
+        273,
+        155,
+        240,
+        155,
+        240,
+        173,
+        213,
+        173,
+    ]
+    E = [
+        321,
+        132,
+        390,
+        132,
+        390,
+        139,
+        346,
+        139,
+        346,
+        148,
+        387,
+        148,
+        387,
+        155,
+        346,
+        155,
+        346,
+        165,
+        390,
+        166,
+        390,
+        173,
+        321,
+        173,
+    ]
+    M = [
+        411,
+        132,
+        441,
+        132,
+        459,
+        160,
+        462,
+        160,
+        477,
+        132,
+        510,
+        132,
+        511,
+        173,
+        486,
+        173,
+        486,
+        144,
+        470,
+        173,
+        452,
+        173,
+        434,
+        144,
+        434,
+        173,
+        410,
+        173,
+    ]
+    I = [533, 132, 557, 133, 558, 174, 533, 173]
+    C = [
+        472,
+        210,
+        449,
+        208,
+        422,
+        206,
+        390,
+        205,
+        365,
+        206,
+        337,
+        210,
+        313,
+        218,
+        296,
+        229,
+        287,
+        241,
+        284,
+        255,
+        285,
+        267,
+        290,
+        278,
+        300,
+        290,
+        318,
+        300,
+        335,
+        306,
+        367,
+        312,
+        397,
+        313,
+        424,
+        313,
+        450,
+        312,
+        473,
+        310,
+        477,
+        294,
+        451,
+        295,
+        414,
+        296,
+        384,
+        295,
+        362,
+        291,
+        348,
+        285,
+        341,
+        277,
+        337,
+        267,
+        338,
+        252,
+        345,
+        239,
+        358,
+        232,
+        378,
+        226,
+        406,
+        223,
+        431,
+        224,
+        459,
+        225,
+        477,
+        227,
+    ]
+    for j, k in enumerate([H, E, M, I, C]):
+        p = local(k)
+        if j == 4:
+            p = subdiv(p, True, 1)
+        # Separate the dark keyline, plated insert and lacquer optically.
+        q = Polygon(p).buffer(0.084, quad_segs=2)
+        a = np.array(q.buffer(0.111 if j < 4 else 0.174, quad_segs=2).exterior.coords)[:-1]
+        emboss(m, "gunmetal", frame, splitline(a, 1.37, True), 0.419, back=0.318, sides="darksteel")
+        emboss(
+            m,
+            "hemiSilver",
+            frame,
+            splitline(np.asarray(q.exterior.coords)[:-1], 0.83, True),
+            0.568 if j < 4 else 0.644,
+            back=0.408,
+            sides="satin",
+        )
