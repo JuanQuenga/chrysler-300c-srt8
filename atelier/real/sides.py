@@ -244,7 +244,7 @@ def cheek(x, z):
 
 
 def lip_line(x):
-    return 250.75 + 2.68 * gauss((x - 364.0) / 52.0) - 2.05 * step(374.0, 444.0, x)
+    return 250.75 + 1.05 * gauss((x - 364.0) / 58.0) - 2.05 * step(374.0, 444.0, x)
 
 
 def sill_edge(d):
@@ -399,7 +399,7 @@ def fair_wall(x, z, y):
     return y
 
 
-def side(x, z, dimples=True, soften=True):
+def side(x, z, dimples=True, soften=True, form=True):
     x, z = np.broadcast_arrays(np.asarray(x, float), np.asarray(z, float))
     q = nominal(x, z)
     y = q[..., 1].copy()
@@ -412,9 +412,11 @@ def side(x, z, dimples=True, soften=True):
     if pick.any():
         from wings import wing
 
-        y[pick] = wing(x[pick], z[pick], y[pick]) + sill_edge(z[pick] - lip_line(x[pick])) * step(
-            443.0, 419.0, x[pick]
-        )
+        u = x[pick]
+        d = z[pick] - lip_line(u)
+        # The bumper skin above the crease is plain at the joint. Ease into the groove.
+        joint = linear(1.0, step(269.0, 283.0, u), step(-1.4, -0.2, d))
+        y[pick] = wing(u, z[pick], y[pick]) + sill_edge(d) * step(443.0, 419.0, u) * joint
     pick = x >= 3284.0
     if pick.any():
         from quarters import body
@@ -438,10 +440,10 @@ def side(x, z, dimples=True, soften=True):
         import cove
 
         cove.apply(x, z, y)
-    if (x < 1549.0).any():
-        import frontdie
+    if form and (x < 1612.0).any():
+        import fenderform
 
-        frontdie.apply(x, z, y)
+        fenderform.apply(x, z, y, q[..., 0])
     if dimples:
         from pockets import press
 

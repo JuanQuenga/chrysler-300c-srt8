@@ -14,17 +14,18 @@ cd chrysler-300c-srt8
 python3.11 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
+atelier/real/run fenderform
 atelier/real/run make snapshot
 atelier/real/run integrity snapshot
 atelier/real/run intrusion snapshot inside
 atelier/real/run checkpoint snapshot out/contours
 ```
 
-The constructor [make.py](../atelier/real/make.py) calls the surface, optical and mechanical modules and applies the final forming corrections. Inputs include the measured camera and landmark tables, spline coefficients, correction fields, native brake-ring tessellation and material parameters. `atelier/real/work/snapshot.glb` is the editable export before baked occlusion. `inside.pkl` holds the cabin subset for the intrusion check. The local `.pkl` files are temporary Python caches. Only load caches you generated yourself.
+`fenderform` rebuilds the front fender surface and stores it in `fender-form.npz`. Run it after changing the body lines or the ledge under the lamp. The constructor [make.py](../atelier/real/make.py) calls the surface, optical and mechanical modules and applies the final forming corrections. Inputs include the measured camera and landmark tables, spline coefficients, correction fields, native brake-ring tessellation and material parameters. `atelier/real/work/snapshot.glb` is the editable export before baked occlusion. `inside.pkl` holds the cabin subset for the intrusion check. The local `.pkl` files are temporary Python caches. Only load caches you generated yourself.
 
 `integrity` lists winding and normal diagnostics. `intrusion` prints any cabin parts seen before the shell or glass. `checkpoint` writes a silhouette image for each camera, plus `scores.json`. With a downloaded release you can run `atelier/real/run checkpoint SRT8.glb out/contours` directly. Orange is observed-only, turquoise is predicted-only and ivory is shared edge. At full resolution the median of the 25 IoUs is 0.98722. Pixel-scale differences can occur with different math libraries.
 
-The baseline [file and binary payload hashes](validation/checksums.json) cover the unbaked and baked GLBs. In the unbaked GLB, the SHA-256 of the binary chunk payload is `0f4808ebf875bd1fd3ef50a4d670887a2b57f8547a3f8c79ef7980d48def07bc`. The test below skips the 12-byte file header, both 8-byte chunk headers and the JSON chunk.
+The baseline [file and binary payload hashes](validation/checksums.json) cover the unbaked and baked GLBs. In the unbaked GLB, the SHA-256 of the binary chunk payload is `__HASH__`. The test below skips the 12-byte file header, both 8-byte chunk headers and the JSON chunk.
 
 ```sh
 python - <<'PY'

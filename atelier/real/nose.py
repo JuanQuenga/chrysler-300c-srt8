@@ -245,6 +245,21 @@ gx = fn(bigrille[:, [1, 0]])
 gz = PchipInterpolator(bigrille[:, 1], bigrille[:, 2])
 
 
+@lru_cache(maxsize=1)
+def _tuck():
+    """How far the top of the lower skin stands in front of the lamp face."""
+    from foreform import corr
+    from lampshelf import BASE, face
+
+    w = ls(91, 700.0, 880.0)
+    p = bumper(w, np.full(91, FZ), seat=False)
+    release = smoother(347.6, 406.0, w) * smoother(855.0, 701.0, w)
+    p[:, 0] += 26.77 * release
+    p = corr(p)
+    d = face(p[:, 1], np.full(91, BASE)) + 2.5 - p[:, 0]
+    return PchipInterpolator(w, np.maximum(d, 0.0) * smoother(880.0, 866.0, w))
+
+
 def bumper(u, z, seat=True):
     u, z = np.broadcast_arrays(u, z)
     w = abs(u)
@@ -274,7 +289,10 @@ def bumper(u, z, seat=True):
     if seat:
         release = smoother(539.0, 572.0, z) * smoother(347.6, 406.0, w) * smoother(855.0, 701.0, w)
         xx += 26.77 * release
-        z = z - 7.64 * release
+        # Around the corner the skin also has to clear the face under the lamp.
+        tuck = smoother(539.0, 570.0, z) * smoother(700.0, 780.0, w)
+        xx += tuck * _tuck()(w.clip(700.0, 880.0))
+        z = z - 7.64 * np.maximum(release, tuck * smoother(880.0, 862.0, w))
     return xyz(xx, yy * np.sign(u), z)
 
 
@@ -284,124 +302,10 @@ def crownrun(u):
     return np.where(col(u <= 1.0), seam(u.clip(0, 1)), hi((u - 1.0).clip(0, 1)))
 
 
-# The car has two creases below the light, at the foot of the short
-# upright and at the outer edge of the shelf. Both were triangulated.
-@lru_cache(maxsize=None)
-def ledges():
-    from foreform import corr
-
-    def raw(P):
-        q = P.copy()
-        for i in range(9):
-            q += P - corr(q)
-        return q
-
-    feet = raw(
-        np.array(
-            [
-                [107.05, 394.5, 571.53],
-                [126.8, 475.8, 572.84],
-                [144.69, 542.41, 573.06],
-                [157.54, 580.79, 573.31],
-                [167.39, 612.73, 573.47],
-                [183.94, 657.74, 573.58],
-                [202.72, 696.96, 573.62],
-                [229.64, 749.85, 573.72],
-                [251.76, 778.22, 575.71],
-            ]
-        )
-    )
-    crests = raw(
-        np.array(
-            [
-                [118.43, 402.2, 609.46],
-                [137.21, 478.25, 609.83],
-                [155.57, 541.49, 610.4],
-                [166.5, 579.9, 610.37],
-                [170.27, 586.58, 609.82],
-                [174.13, 593.01, 607.21],
-                [187.11, 613.83, 594.8],
-                [202.28, 644.67, 586.8],
-                [210.54, 669.06, 586.78],
-                [216.8, 690.5, 591.03],
-                [226.4, 714.09, 600.14],
-                [240.56, 740.04, 620.72],
-                [252.62, 754.08, 646.84],
-            ]
-        )
-    )
-    foot = cubic(
-        np.vstack([feet, corner(583.8)]),
-        [0.0, 0.191, 0.355, 0.451, 0.537, 0.644, 0.745, 0.873, 0.951, 1.0],
-    )
-    crest = cubic(
-        np.vstack([crests, corner(658.7)]),
-        [
-            0.0,
-            0.189,
-            0.345,
-            0.436,
-            0.452,
-            0.469,
-            0.523,
-            0.602,
-            0.662,
-            0.717,
-            0.782,
-            0.851,
-            0.932,
-            1.0,
-        ],
-    )
-    return foot, crest
-
-
-def hinge(a, s):
-    # C1 rounding of a change of direction, constant away from the fold.
-    return np.where(a > s, a, np.maximum(0.0, a + s) ** 2 / (4.0 * s))
-
-
 def shelf(u, v):
-    u, v = np.broadcast_arrays(u, v)
-    k = linear(404.0, B_WIDTH, 0.85 * u + 0.15 * u**4)
-    a = bumper(k, FZ)
-    d = lo(u)
-    foot, crest = ledges()
-    b = foot(u)
-    c = crest(u)
-    t0 = 0.262
-    t1 = 0.617
-    v0 = (b - a) / t0
-    v1 = (c - b) / (t1 - t0)
-    v2 = (d - c) / (1.0 - t1)
-    p = (
-        a
-        + v0 * col(v)
-        + (v1 - v0) * col(hinge(v - t0, 0.032))
-        + (v2 - v1) * col(hinge(v - t1, 0.035))
-    )
-    # The forward face is very gently crowned. The shelf itself returns
-    # through a concave radius at the base of the lens.
-    e = sin(clip((v - t0) / (t1 - t0)) * pi) ** 2
-    p -= X * col(0.659 * e * step(0.98, 0.8, u))
-    s = clip((v - t1) / (1.0 - t1))
-    p -= Z * col(1.12 * sin(s * pi) * step(0.89, 0.731, u))
-    # Only the small curve residual vanishes at the terminal vertical.
-    a1 = corner(FZ)
-    b1 = corner(583.8)
-    c1 = corner(658.7)
-    d1 = corner(681.0)
-    v0 = (b1 - a1) / t0
-    v1 = (c1 - b1) / (t1 - t0)
-    v2 = (d1 - c1) / (1.0 - t1)
-    r = (
-        a1
-        + v0 * col(v)
-        + (v1 - v0) * col(hinge(v - t0, 0.032))
-        + (v2 - v1) * col(hinge(v - t1, 0.035))
-    )
-    p += col(smoother(0.796, 1.0, u)) * (corner(r[..., 2]) - r)
-    return p
+    from lampshelf import shelf as ledge
+
+    return ledge(u, v)
 
 
 def bumper_border():

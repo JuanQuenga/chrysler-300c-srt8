@@ -70,6 +70,18 @@ def axis(u):
     return direction(abs(u)) * xyz(1.0, np.sign(u), 1.0)
 
 
+def calm(fn):
+    """Keep the broad trend of a fitted correction outboard of the slots. The
+    short waves came from single glints and read as ripples in the lip."""
+    from scipy.ndimage import gaussian_filter1d
+
+    w = ls(1761, 0.0, 880.0)
+    a = fn(w)
+    b = gaussian_filter1d(a, 80.0, axis=0, mode="nearest")
+    k = step(440.0, 560.0, w) * step(879.0, 820.0, w)
+    return CubicSpline(w, mix(a, b, k) if a.ndim == 2 else linear(a, b, k))
+
+
 @lru_cache(2)
 def die(label=None):
     if label == "":
@@ -77,7 +89,7 @@ def die(label=None):
     path = A / "front-chin.npz" if not label else WORK / (label + ".npz")
     if path.exists():
         d = np.load(path)
-        return CubicSpline(d["w"], d["m"], bc_type="clamped")
+        return calm(CubicSpline(d["w"], d["m"], bc_type="clamped"))
 
 
 def cover(q, u):

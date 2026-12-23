@@ -6,7 +6,7 @@
 
 ![Inferno Red 2010 Chrysler 300C SRT8 rendered in Cycles from the published surfaces](docs/images/inferno.jpg)
 
-> **Round 9 is where the agent got to.** This is a work in progress. Anyone is welcome to take it further. The measurements, panel generators, editable files and known misses are here so you can pick up where the agent left off.
+> **Round 10 is where the agent got to.** This is a work in progress. Anyone is welcome to take it further. The measurements, panel generators, editable files and known misses are here so you can pick up where the agent left off.
 
 ## Take a look
 
@@ -19,7 +19,7 @@
 | [Photo comparison](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Comparisons.html) · 5 MiB | Open the five matched cameras side by side, change the opacity or drag a divider over the car. |
 | [All release files and checksums](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/tag/v0.1.0) | Check downloads against the supplied SHA-256 hashes. |
 
-The viewer is self-contained. It works without a server. The car has **5,140,136 triangles** and **3,116,630 vertices**. A desktop with hardware acceleration makes it easier to inspect the fine details.
+The viewer is self-contained. It works without a server. The car has **5,164,268 triangles** and **3,128,708 vertices**. A desktop with hardware acceleration makes it easier to inspect the fine details.
 
 ## Same camera, different car
 
@@ -75,6 +75,17 @@ The quarter-panel crease meets the outer lens, the trunk seam follows the inner 
 <summary><strong>Inspect the grille, headlight and hood junction</strong></summary>
 
 ![Front lamp with modeled reflectors, projector lens, marker and mesh grille](docs/images/viewer-v9.jpg)
+
+</details>
+
+<details open>
+<summary><strong>Round 10 · Why the front fender was rebuilt</strong></summary>
+
+![Photograph, round nine and round ten of the front fender, headlamp ledge and lower lip from two cameras](docs/images/fender.jpg)
+
+Round 9 scored 98.72% on the outline and its fender still looked like foil. One flexible sheet had been bent to satisfy a handful of glints. The score could not see that, because the fender sits inside the silhouette.
+
+The panel has **two body lines**. The door shoulder runs forward behind the wheel flare, comes out ahead of the arch and turns down into the bumper corner. A second line starts at the mirror, follows the hood gap over the arch and turns down behind the headlamp. Four cameras place that second line 54 to 72 mm outboard of the gap and only about 15 mm below it. [fenderform.py](atelier/real/fenderform.py) builds plain surfaces between those lines and joins them with fillets of known size. [lampshelf.py](atelier/real/lampshelf.py) does the same for the ledge under the lamp. The outline score is unchanged.
 
 </details>
 

@@ -76,11 +76,19 @@ def build(m):
     q1 = q - s * 1.52 + Z * col(upper * 0.53)
     r = smoother(0.82, 0.68, outer[:, 0] / L) * smoother(-0.01, 0.069, outer[:, 0] / L)
     tip = q - s * 24.1 + Z * col(upper * (18.61 - 8.64 * r)) + X * col(29.44 * upper * r)
+    # The top of the guard runs straight back to the foot of the bumper face.
+    from lampshelf import seat
+
+    rim = step(H - 6.1, H - 0.5, outer[:, 1])
+    land = rim * smoother(1.0, 0.985, outer[:, 0] / L)
+    # A little past the paint so that no gap can open along the joint.
+    tip = mix(tip, seat(q) - 1.8 * s * xyz(1.0, 1.0, 0.0), land)
 
     # A second, darker break below the sill of the lamp. A shallow taper
     # carries the painted bridge into the convex rib on the front molding.
     def roll(v):
-        return mix(q1, tip, v) - Z * col(clip(upper) * 1.73 * 4.0 * v * (1.0 - v))
+        return mix(q1, tip, v) - Z * col(clip(upper - land) * 1.73 * 4.0 * v * (1.0 - v))
+
 
     ring = np.stack(
         [q, q1, roll(0.05), roll(0.18), roll(0.42), roll(0.72), roll(0.91), roll(1.0)], 1

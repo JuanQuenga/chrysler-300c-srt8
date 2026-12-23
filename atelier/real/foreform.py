@@ -128,10 +128,22 @@ def uncompensated(p):
     return new + lens_adjustment(new)
 
 
+def sweep(p):
+    """Ease the shared edge at the bumper corner back by two millimetres.
+
+    The face under the lamp has to round into the fender over about 100 mm. The
+    change starts and ends behind the guard strip and at the foot of the lens.
+    """
+    x, y, z = split(p)
+    amount = 2.2 * step(492.0, 556.0, z) * step(686.0, 636.0, z)
+    amount = amount * gauss((x - 266.0) / 27.0) * step(728.0, 768.0, abs(y))
+    return p - Y * col(amount * np.sign(y))
+
+
 def corr(p):
     from wrapdie import correct
 
-    return correct(uncompensated(p))
+    return sweep(correct(uncompensated(p)))
 
 
 def selected(m):

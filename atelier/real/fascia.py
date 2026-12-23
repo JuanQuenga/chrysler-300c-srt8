@@ -44,11 +44,24 @@ def circles():
     return [center, a, b, a[::-1] * [-1, 1], b[::-1] * [-1, 1]]
 
 
-def lowerZ(u):
+def creaseZ(u):
+    """Height of the lower crease, ignoring the fog lamp. Level under the slots,
+    then easing down to the mark at the wheel opening."""
     w = np.abs(u)
-    return (
-        260.2 + 1.2 * step(110, 506, w) - 22.4 * gauss((w - 646) / 66.0) - 10.8 * step(708, 871, w)
-    )
+    return 260.2 + 1.0 * step(110, 506, w) - 10.45 * smoother(560.0, 872.0, w)
+
+
+def bezelZ(u):
+    """Lower edge of the rim around the fog lamp, concentric with its opening."""
+    t = (np.abs(u) - 654.48) / 83.0
+    return 319.13 - 79.6 * np.sqrt(np.maximum(1.0 - t * t, 0.0))
+
+
+def lowerZ(u):
+    # The crease wraps under the rim between two tight corners.
+    a, b = creaseZ(u), bezelZ(u)
+    h = np.maximum(4.2 - abs(a - b), 0.0) / 4.2
+    return np.minimum(a, b) - 4.2 * h**3 / 6.0
 
 
 def lipZ(u):
@@ -58,8 +71,8 @@ def lipZ(u):
     )
 
 
-def rail_bottom(u):
-    return bumper(u, lowerZ(u))
+def rail_bottom(u, height=None):
+    return bumper(u, lowerZ(u) if height is None else height)
 
 
 def rail_axis():
@@ -360,7 +373,7 @@ def lower_face(m, level=1):
     for p in holes:
         for v in [-1.6, -4.5, -9.5]:
             points.append(inset(p, v))
-    u = ls(122, -880, 880)
+    u = seq(ls(122, -880, 880), ls(90, 575, 735), ls(90, -735, -575))
     for d in [1.25, 4.0, 9.0, 16.0]:
         points.append(uv(u, lowerZ(u) + d))
     sheet(m, "red", bump_q, border(), holes, points, 10.0, -X)
@@ -376,16 +389,31 @@ def lower_face(m, level=1):
 @lru_cache(maxsize=1)
 def calibration():
     t = np.load(A / "lip-fit.npz")
-    return CubicSpline(t["axis"], t["delta"])
+    return chincrown.calm(CubicSpline(t["axis"], t["delta"]))
 
 
-def chin_section(u, apply=True):
+@lru_cache(maxsize=1)
+def taper_out():
+    """Run the lower ridge out toward the wheel in one easy curve. Several rolls
+    end within 80 mm of each other there and their sum leaves a small hook."""
+    w = ls(881, 0.0, 880.0)
+    q, _ = chin_section(w, fair_end=False)
+    even = gaussian_filter1d(q, 27.0, axis=0, mode="nearest")
+    # Mirror the slope at the wheel so the end does not flatten.
+    pad = 2.0 * q[-1] - q[-101:-1][::-1]
+    even[-101:] = gaussian_filter1d(np.concatenate([q[-201:], pad]), 27.0, axis=0)[100:201]
+    k = step(610.0, 690.0, w) * step(879.0, 842.0, w)
+    return CubicSpline(w, (even - q) * k[:, None, None])
+
+
+def chin_section(u, apply=True, fair_end=True):
     # The small return above the secondary slot casts a hard shadow. Along the
     # sides this section becomes the part line wrapping under the fog-lamp cup.
     u = np.asarray(u)
     w = abs(u)
     sg = np.sign(u)
-    p = rail_bottom(u)
+    # Build the lip under an uninterrupted crease. The fog lamp comes last.
+    p = rail_bottom(u, creaseZ(u))
     end = step(759, 880, w)
     angle = step(475, 882, w)
     n = unit(xyz(-1 + angle, sg * (angle + 0.19 * step(260, 650, w)), 0.0))
@@ -553,7 +581,41 @@ def chin_section(u, apply=True):
     from liproll import rolled
 
     q = chincrown.finish(rolled(q, u), u)
-    return q, n
+    if not fair_end:
+        return q, n
+    q[..., 5:, :] += taper_out()(w.clip(0.0, 880.0))[..., 5:, :] * xyz(1.0, sg, 1.0)[..., None, :]
+    return wrap_bezel(q, u), n
+
+
+def wrap_bezel(q, u):
+    """Cut the fog-lamp rim into the finished lip without moving the lip."""
+    w = np.abs(u)
+    pick = (w > 560.0) & (w < 750.0) & (lowerZ(u) < creaseZ(u) - 1e-9)
+    if not np.any(pick):
+        return q
+    q = q.copy()
+    v = np.asarray(u)[pick]
+    old = q[pick]
+    rim = chincrown.cover(rail_bottom(v), v)
+    new = old.copy()
+    # The groove keeps its section and follows the rim.
+    new[:, :5] = old[:, :5] + (rim - old[:, 0])[:, None]
+    foot = old[:, 12, 2]
+    ratio = (new[:, 4, 2] - foot) / (old[:, 4, 2] - foot)
+    for i in range(len(v)):
+        order = np.argsort(old[i, 4:13, 2])
+        height = old[i, 4:13, 2][order]
+
+        def lip(z):
+            return np.array([np.interp(z, height, c) for c in old[i, 4:13][order].T]).T
+
+        z = foot[i] + (old[i, 5:12, 2] - foot[i]) * ratio[i]
+        # Close the small step between the rim and the face within 7 mm.
+        step_ = new[i, 4] - lip(new[i, 4, 2])
+        new[i, 5:12] = lip(z) + step_ * smoother(7.0, 0.0, new[i, 4, 2] - z)[:, None]
+        new[i, 5:12, 2] = z
+    q[pick] = new
+    return q
 
 
 def underlip(m, u, p):
@@ -667,7 +729,9 @@ def blade(m):
     with m.mirror(False):
         from sides import lip_line
 
-        a = side(x, lip_line(x) + 1.17)
+        # The groove starts a little behind the joint with the bumper skin.
+        g = x[x > FR + 15.0]
+        a = side(g, lip_line(g) + 1.17)
         m.tube("return", a, 0.73, 6, axis=Z)
         m.band("return", side(x, frontFloor(x)), -43 * Y, -Z)
 

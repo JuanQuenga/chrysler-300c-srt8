@@ -207,6 +207,9 @@ def guidepts():
         )
         for d in stations:
             guides.append(arches[1].at(s, d))
+    from fenderform import guides as line
+
+    guides.append(line())
     from pockets import guides as die
 
     guides.extend(die())
@@ -274,6 +277,12 @@ def edges():
         3726.0,
     )
     front = seq(ls(66, 183, 664), ls(32, 664, 780), [681, 724, 752, 772])
+    # Share the bumper's own vertices where its lower crease meets this edge.
+    from fascia import chin_section
+
+    crease = chin_section(np.array([880.0]))[0][0, :13, 2]
+    front = front[np.min(abs(front[:, None] - crease), axis=1) > 0.9]
+    front = np.sort(np.r_[front, crease])
     aftz = seq(ls(66, 296.89, 733), ls(67, 733, 1061), [951], ls(34, 349, 374))
     t = top(backbone)
     right = uv(RR, aftz)

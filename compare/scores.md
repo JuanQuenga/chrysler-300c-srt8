@@ -72,3 +72,13 @@ The 25 original views have a median silhouette IoU of 98.72 percent. The median 
 A total of 46 local photo/render pairs cover the red 2010, the blue 2010, the black 2009 and component details. The trunk reflection in 97 now travels across the central panel in a much straighter line. The upper door line and lower return read clearly in profile. The tire edge in 03, the reflected wall above the rear arch in 14, the underbody in 53, the rear lens in 25 and the bright chrome and optics in 19 still need work. Lighting remains at seven. This is a checkpoint that others can continue.
 
 The separate five-view silver-car study uses another LX of unconfirmed year. Its manually traced profile has 97.21 percent overlap with the GLB's filled exterior silhouette and 96.80 percent with raw projected coverage. The door trim and number of clear lamp bands are different on that car. These results do not enter the original 25-view median.
+
+## Round 10
+
+This round covers the front corner only. The silhouette median is unchanged at 98.72 percent, with a one pixel median edge distance and 3.6 pixels at the 90th percentile. Everything that changed sits inside the outline, which is why the earlier rounds could score well and look wrong.
+
+The round 9 fender carried a correction fitted to individual glints. It reproduced those points and rippled between them. It has been removed. The panel is now assembled from a side plane, an upper face, a narrow strip beside the hood and a flare around the wheel. The two body lines that separate them were traced in cameras 17, 74, 98, 131 and 132. The upper line was triangulated from four of those views between stations 310 and 430. Behind station 500 its height comes from the hood plane and is less certain.
+
+The ledge below the headlamp uses one bumper face with the crest cut across it. The face meets the fender side with matching slope and curvature. The crease along the lower lip runs level and wraps the fog lamp rim between two tight corners. The lip under it no longer dips.
+
+In the black car's showroom view, the ceiling strip now follows the photographed path over the upper line, across the flare and down to a point ahead of the wheel. The exact position of that reflection still differs. The facet ahead of the wheel reads lighter than it does on the blue car. The headlamp washers seen on some cars are not modeled. No numeric ratings were assigned to this round. The remaining items from round 9 are still open.

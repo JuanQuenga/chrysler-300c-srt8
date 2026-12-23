@@ -175,7 +175,7 @@ def nose_cover(m):
         -X + 0.63 * Z,
         True,
     )
-    m.tube("gap", shelf(ls(82), 0), 0.98, 6, axis=Z)
+    m.tube("gap", shelf(ls(82, 0.0, 0.8), 0), 0.98, 6, axis=Z)
 
 
 def sight():
