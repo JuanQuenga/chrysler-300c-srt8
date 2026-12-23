@@ -2,7 +2,7 @@
   "uri": "SRT8.glb",
   "mimeType": "model/gltf-binary",
   "validatorVersion": "2.0.0-dev.3.10",
-  "validatedAt": "2026-12-13T23:10:49.890Z",
+  "validatedAt": "2026-12-23T18:28:59.359Z",
   "issues": {
     "numErrors": 0,
     "numWarnings": 0,
@@ -23,7 +23,7 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 121207488
+        "byteLength": 121690464
       },
       {
         "pointer": "/images/0",
@@ -46,8 +46,8 @@
     "hasTextures": true,
     "hasDefaultScene": true,
     "drawCallCount": 802,
-    "totalVertexCount": 3116630,
-    "totalTriangleCount": 5140136,
+    "totalVertexCount": 3128708,
+    "totalTriangleCount": 5164268,
     "maxUVs": 1,
     "maxInfluences": 0,
     "maxAttributes": 3

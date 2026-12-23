@@ -25,7 +25,7 @@ atelier/real/run checkpoint snapshot out/contours
 
 `integrity` lists winding and normal diagnostics. `intrusion` prints any cabin parts seen before the shell or glass. `checkpoint` writes a silhouette image for each camera, plus `scores.json`. With a downloaded release you can run `atelier/real/run checkpoint SRT8.glb out/contours` directly. Orange is observed-only, turquoise is predicted-only and ivory is shared edge. At full resolution the median of the 25 IoUs is 0.98722. Pixel-scale differences can occur with different math libraries.
 
-The baseline [file and binary payload hashes](validation/checksums.json) cover the unbaked and baked GLBs. In the unbaked GLB, the SHA-256 of the binary chunk payload is `__HASH__`. The test below skips the 12-byte file header, both 8-byte chunk headers and the JSON chunk.
+The baseline [file and binary payload hashes](validation/checksums.json) cover the unbaked and baked GLBs. In the unbaked GLB, the SHA-256 of the binary chunk payload is `8a5ec5abfe51e01401bff7cf3b22e84cd8fbe3b7eab1776b2b7200c80c48b8dc`. The test below skips the 12-byte file header, both 8-byte chunk headers and the JSON chunk.
 
 ```sh
 python - <<'PY'

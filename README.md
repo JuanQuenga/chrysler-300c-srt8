@@ -6,7 +6,7 @@
 
 ![Inferno Red 2010 Chrysler 300C SRT8 rendered in Cycles from the published surfaces](docs/images/inferno.jpg)
 
-> **Round 10 is where the agent got to.** This is a work in progress. Anyone is welcome to take it further. The measurements, panel generators, editable files and known misses are here so you can pick up where the agent left off.
+> **Round 10 is where the agent got to.** This is a work in progress. The v0.1.0 downloads below still contain round 9. Anyone is welcome to take it further. The measurements, panel generators, editable files and known misses are here so you can pick up where the agent left off.
 
 ## Take a look
 
