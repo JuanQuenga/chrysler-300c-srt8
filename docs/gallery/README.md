@@ -1,6 +1,6 @@
 # The five matched cameras
 
-[Download the offline gallery](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Comparisons.html) · [Car](../../README.md) · [Measurements](../../examples/srt8/README.md) · [Render the set](../build.md) · [Photo credits](../../CREDITS.md#silver-srt8-photographs)
+[Download the offline gallery](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Comparisons.html) · [Car](../../README.md) · [Measurements](../../examples/srt8/README.md) · [Render the set](../build.md) · [Photo credits](../../CREDITS.md#silver-srt8-photographs)
 
 These photographs show a silver first-generation SRT8 of unconfirmed year. The red 2010 model wears silver for the comparison. The studio floor and lighting differ from the garage. The front wheels are turned to the camera fit. We kept the 2010 trim and bodywork. Click a full frame to inspect the edges at 1440 × 960. The pairs below use identical crops on each side.
 

@@ -1,6 +1,6 @@
 {
   "name": "chrysler-300c-srt8",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Offline viewer for the 2010 Chrysler 300C SRT8 reconstruction",
   "license": "MIT-advertising",

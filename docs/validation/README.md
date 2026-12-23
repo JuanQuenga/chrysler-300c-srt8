@@ -32,7 +32,7 @@ The silver car did not supply the 2010 body shape. It did supply its own camera 
 
 ![Registered single-photo depth compared with the public mesh and a vertical section at pixel column 823](../images/profile-depth.png)
 
-We used [Apple Depth Pro](https://huggingface.co/apple/DepthPro-hf) on the silver profile and registered the field to 22 controls. Of the 350,842 valid interior pixels, half differ from the mesh by at most **38.1 mm** and 90% by at most **97.5 mm**. Orange marks a surface estimated farther from the camera than the ray hit. Turquoise marks a closer one.
+We used [Apple Depth Pro](https://huggingface.co/apple/DepthPro-hf) on the silver profile and registered the field to 22 controls. Of the 350,842 valid interior pixels, half differ from the mesh by at most **38.3 mm** and 90% by at most **97.8 mm**. Orange marks a surface estimated farther from the camera than the ray hit. Turquoise marks a closer one.
 
 Follow column 823 between heights of 662 and 270 mm. The registered estimate turns in by 19.1 mm and the GLB by 53.4 mm. The image column crosses the side molding and a small range of X positions. That is why it samples a different section from the fixed 50.82 mm return above. Both curves depend on the camera fit, and the two cars differ.
 

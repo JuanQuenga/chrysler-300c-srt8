@@ -2,22 +2,22 @@
 
 **An open reconstruction of the first-generation LX sedan, from a real walkaround to an editable 3D model.**
 
-[Download the viewer](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C.html) &nbsp; · &nbsp; [Get the GLB](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/SRT8.glb) &nbsp; · &nbsp; [Compare with photos](docs/gallery/README.md) &nbsp; · &nbsp; [Build it](docs/build.md) &nbsp; · &nbsp; [Try another car](https://github.com/JuanQuenga/autometrology)
+[Download the viewer](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Chrysler-300C.html) &nbsp; · &nbsp; [Get the GLB](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/SRT8.glb) &nbsp; · &nbsp; [Compare with photos](docs/gallery/README.md) &nbsp; · &nbsp; [Build it](docs/build.md) &nbsp; · &nbsp; [Try another car](https://github.com/JuanQuenga/autometrology)
 
 ![Inferno Red 2010 Chrysler 300C SRT8 rendered in Cycles from the published surfaces](docs/images/inferno.jpg)
 
-> **Round 10 is where the agent got to.** This is a work in progress. The v0.1.0 downloads below still contain round 9. Anyone is welcome to take it further. The measurements, panel generators, editable files and known misses are here so you can pick up where the agent left off.
+> **Round 10 is where the agent got to.** This is a work in progress. Anyone is welcome to take it further. The measurements, panel generators, editable files and known misses are here so you can pick up where the agent left off.
 
 ## Take a look
 
 | Download | What you can do |
 | --- | --- |
-| [Offline Three.js viewer](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C.html) · 115 MiB | Save the HTML, open it locally and orbit the car. Change paint, turn the lights or use inspection stripes to follow a reflection across panels. |
-| [GLB model](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/SRT8.glb) · 116 MiB | Import the 802 named meshes and PBR materials. The file uses meters with Y up. |
-| [Blender scene](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C-SRT8.blend) · 113 MiB | Edit the geometry and shaders. Five cameras contain rectified reference photos for viewport comparison. The studio lighting is packed. |
-| [SolidCraft assembly](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C-SRT8.sc) · 80 MiB | Inspect the 794 mesh bodies and four native slotted brake rings. The separate [ring sketches, STEP and GLB](atelier/real/cad) are in the checkout. |
-| [Photo comparison](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Comparisons.html) · 5 MiB | Open the five matched cameras side by side, change the opacity or drag a divider over the car. |
-| [All release files and checksums](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/tag/v0.1.0) | Check downloads against the supplied SHA-256 hashes. |
+| [Offline Three.js viewer](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Chrysler-300C.html) · 116 MiB | Save the HTML, open it locally and orbit the car. Change paint, turn the lights or use inspection stripes to follow a reflection across panels. |
+| [GLB model](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/SRT8.glb) · 117 MiB | Import the 802 named meshes and PBR materials. The file uses meters with Y up. |
+| [Blender scene](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Chrysler-300C-SRT8.blend) · 113 MiB | Edit the geometry and shaders. Five cameras contain rectified reference photos for viewport comparison. The studio lighting is packed. |
+| [SolidCraft assembly](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Chrysler-300C-SRT8.sc) · 80 MiB | Inspect the 794 mesh bodies and four native slotted brake rings. The separate [ring sketches, STEP and GLB](atelier/real/cad) are in the checkout. |
+| [Photo comparison](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Comparisons.html) · 5 MiB | Open the five matched cameras side by side, change the opacity or drag a divider over the car. |
+| [All release files and checksums](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/tag/v0.2.0) | Check downloads against the supplied SHA-256 hashes. |
 
 The viewer is self-contained. It works without a server. The car has **5,164,268 triangles** and **3,128,708 vertices**. A desktop with hardware acceleration makes it easier to inspect the fine details.
 
@@ -35,7 +35,7 @@ Photos by [OWS Photography](CREDITS.md#silver-srt8-photographs), cropped, masked
 
 ## How the shape emerged
 
-![Three stages from one camera showing a silhouette hull, fitted panels and the ninth-round render](docs/images/rounds.jpg)
+![Three stages from one camera showing a silhouette hull, fitted panels and the tenth-round render](docs/images/rounds.jpg)
 
 **The first shape scored well and looked terrible.** Intersecting silhouettes on a 5 mm grid recovered the car's envelope. A wheel could still be fused to a fender. The useful breakthrough was to fit individual surfaces around shared boundaries and to check reflections inside the outline.
 

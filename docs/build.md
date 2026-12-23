@@ -2,7 +2,7 @@
 
 [Back to the model](../README.md) · [Measurement sheet](../dimensions.md) · [All five public comparisons](gallery/README.md) · [Source credits](../CREDITS.md)
 
-The quickest way to see the car is to download the [offline HTML viewer](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.1.0/Chrysler-300C.html) and open it locally. Everything below is for changing or evaluating the model.
+The quickest way to see the car is to download the [offline HTML viewer](https://github.com/JuanQuenga/chrysler-300c-srt8/releases/download/v0.2.0/Chrysler-300C.html) and open it locally. Everything below is for changing or evaluating the model.
 
 ## Rebuild the geometry
 
